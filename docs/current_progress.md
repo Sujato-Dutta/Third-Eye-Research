@@ -1,5 +1,13 @@
 # Third Eye: current execution progress
 
+## November 28, 10:36 IST
+
+Nine of the 12 seeds have finished scoring, covering 67 of 94
+checkpoint evaluations. The three completed GPU jobs **3615341–3615343**
+took 6 h 32 min to 6 h 35 min. The last three seeds are in job
+**3615344**, which is still pending on GPU priority with no scheduled
+start. The final review **3615345** waits for that job.
+
 ## November 27, 18:40 IST
 
 Lonestar6 has scored 53 of 94 checkpoint evaluations. The two seeds
