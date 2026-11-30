@@ -196,6 +196,7 @@ class BubblewrapSandbox:
         timeout=8,
         memory_mb=1024,
         executable_sha256=None,
+        legacy_clear_environment=False,
     ):
         if os.name != "posix" or timeout <= 0 or memory_mb < 128:
             raise SandboxUnavailable("Bubblewrap requires Linux and valid limits")
@@ -203,6 +204,7 @@ class BubblewrapSandbox:
         if not binary:
             raise SandboxUnavailable("Bubblewrap executable unavailable")
         self.executable = str(Path(binary).resolve())
+        self.legacy_clear_environment = legacy_clear_environment
         if (
             executable_sha256
             and hashlib.sha256(Path(binary).read_bytes()).hexdigest()
@@ -234,14 +236,17 @@ class BubblewrapSandbox:
             )
 
     def command(self, directory, arguments):
+        launcher = ["/usr/bin/env", "-i"] if self.legacy_clear_environment else []
+        clear_environment = [] if self.legacy_clear_environment else ["--clearenv"]
         argv = [
+            *launcher,
             self.executable,
             "--unshare-all",
             "--die-with-parent",
             "--new-session",
             "--cap-drop",
             "ALL",
-            "--clearenv",
+            *clear_environment,
             "--ro-bind",
             "/usr",
             "/usr",
@@ -329,6 +334,7 @@ def sandbox_from_config(path):
             config.get("timeout_seconds", 8),
             config.get("memory_mb", 1024),
             config.get("executable_sha256"),
+            legacy_clear_environment=config.get("legacy_clear_environment", False),
         )
     if config.get("engine") != "docker":
         raise ValueError("Select an isolated Docker or Bubblewrap verifier")

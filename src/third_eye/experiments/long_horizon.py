@@ -1,4 +1,5 @@
 """Predeclared paired trajectories: two families, two scales, T=3 and T=5."""
+from copy import deepcopy
 from dataclasses import replace
 
 import numpy as np
@@ -21,6 +22,7 @@ POLICIES = ("native", "mitigated")
 ROLES = ("target_test", "ood_test", "retention_test")
 ENDPOINTS = ("g1", "native_h3_gain", "native_h5_gain", "native_h3_minus_h1",
              "native_h5_minus_h1", "mitigation_h3", "mitigation_h5", "native_h5_minus_h3")
+H2_ENDPOINTS = ("native_h2_gain", "native_h2_minus_h1", "mitigation_h2")
 DECLARATION = {
     "version": "long_horizon_20261109", "models": MODELS, "task": "math",
     "seeds_per_model": 4, "policies": list(POLICIES), "max_generation": 5,
@@ -42,16 +44,40 @@ DECLARATION = {
 }
 
 
-def configured(template, model, seed):
+def extension_declaration(task, rank):
+    if task not in {"math", "code"} or rank not in {8, 16, 32}:
+        raise ValueError("Expected math or code with LoRA rank 8, 16, or 32")
+    if task == "math" and rank == 16:
+        raise ValueError("The original rank-16 math cohort supplies this comparison")
+    declaration = deepcopy(DECLARATION)
+    for key in ("worker_gpu_hour_ceiling", "continuous_two_gpu_project_ceiling", "calendar_days"):
+        declaration.pop(key)
+    declaration.update(
+        version="paired_rank_task_trajectories_v1", task=task, rank=rank, alpha=2*rank,
+        horizons=[2, 3, 5],
+        qwen_reuse="none; generate and train the shared prefix at the assigned rank",
+        scope=f"four fixed backbones; four paired seeds per model; {task}; LoRA rank {rank}",
+    )
+    if task == "code":
+        declaration["training_prompts"] = 306
+        declaration["evaluation_items"] = {"target_test": 128, "ood_test": 128, "retention_test": 256}
+    return declaration
+
+
+def configured(template, model, seed, declaration=None):
+    declaration = DECLARATION if declaration is None else declaration
     spec = MODELS[model]
     if seed not in spec["seeds"]:
         raise ValueError("Seed not in fixed trajectory cohort")
     chat = {"date_string": "11 Oct 2026"}
     if model.startswith("qwen"):
         chat["enable_thinking"] = False
+    training = replace(template.training, learning_rate=3e-5, max_steps=25)
+    if declaration is not DECLARATION:
+        training = replace(training, rank=declaration["rank"], alpha=declaration["alpha"])
     return replace(template,
         model=replace(template.model, name=spec["official"], revision=spec["revision"], chat_kwargs=chat),
-        training=replace(template.training, learning_rate=3e-5, max_steps=25),
+        training=training,
         protocol=replace(template.protocol, seed=seed, depth=5, candidate_size=8))
 
 
@@ -93,8 +119,10 @@ def train_step(backend, config, policy, generation, batch, optimizer_seed, termi
         "terminal": not available, "batch_ids": [c.example.id for c in batch] if batch is not None else []}
 
 
-def item_contrasts(values):
+def item_contrasts(values, include_h2=False):
     needed = ("m0", "m1", "native_t3", "native_t5", "mitigated_t3", "mitigated_t5")
+    if include_h2:
+        needed += ("native_t2", "mitigated_t2")
     if any(k not in values for k in needed):
         raise ValueError("Missing fixed trajectory checkpoint")
     arrays = {k: np.asarray(values[k], dtype=float) for k in needed}
@@ -102,15 +130,21 @@ def item_contrasts(values):
     if len(shape) != 1 or not shape[0] or any(x.shape != shape or not np.isin(x, [0, 1]).all()
                                             for x in arrays.values()):
         raise ValueError("Aligned binary shared-item outcomes required")
-    b, first, n3, n5, m3, m5 = (arrays[k] for k in needed)
-    return np.stack((first-b, n3-b, n5-b, n3-first, n5-first, m3-n3, m5-n5, n5-n3))
+    b, first, n3, n5, m3, m5 = (arrays[k] for k in needed[:6])
+    effects = (first-b, n3-b, n5-b, n3-first, n5-first, m3-n3, m5-n5, n5-n3)
+    if include_h2:
+        n2, m2 = (arrays[k] for k in needed[6:])
+        effects += (n2-b, n2-first, m2-n2)
+    return np.stack(effects)
 
 
-def summarize(matrices, model, draws=5000):
+def summarize(matrices, model, draws=5000, declaration=None):
+    declaration = DECLARATION if declaration is None else declaration
+    endpoints = ENDPOINTS + H2_ENDPOINTS if 2 in declaration["horizons"] else ENDPOINTS
     if model not in MODELS or set(matrices) != set(ROLES) or draws < 100:
         raise ValueError("Declared model, roles and bootstrap budget required")
     values = {r: np.asarray(matrices[r], dtype=float) for r in ROLES}
-    if any(x.ndim != 3 or x.shape[:2] != (4, len(ENDPOINTS)) or x.shape[2] < 1 or
+    if any(x.ndim != 3 or x.shape[:2] != (4, len(endpoints)) or x.shape[2] < 1 or
            not np.isfinite(x).all() for x in values.values()):
         raise ValueError("Four complete paired seeds per model required")
     rng = np.random.default_rng(DECLARATION["bootstrap_seed"]+list(MODELS).index(model))
@@ -119,7 +153,7 @@ def summarize(matrices, model, draws=5000):
     for role in ROLES:
         data = values[role]
         j = data.shape[2]
-        boot = np.empty((draws, len(ENDPOINTS)))
+        boot = np.empty((draws, len(endpoints)))
         for first in range(0, draws, 64):
             stop = min(first+64, draws)
             iw = rng.multinomial(j, np.full(j, 1/j), size=stop-first)/j
@@ -128,9 +162,10 @@ def summarize(matrices, model, draws=5000):
         points.append(data.mean(axis=(0, 2)))
         boots.append(boot)
     point, boot = np.mean(points, axis=0), np.mean(boots, axis=0)
-    alpha = .05/(len(MODELS)*len(ENDPOINTS))
+    family_size = len(MODELS)*len(endpoints)
+    alpha = .05/family_size
     result = {}
-    for i, name in enumerate(ENDPOINTS):
+    for i, name in enumerate(endpoints):
         result[name] = {"mean_pp": float(100*point[i]),
             "exploratory_ci95_pp": (100*np.quantile(boot[:, i], [.025, .975])).tolist(),
             "simultaneous_ci95_pp": (100*np.quantile(boot[:, i], [alpha/2, 1-alpha/2])).tolist(),
@@ -138,5 +173,5 @@ def summarize(matrices, model, draws=5000):
                 "exploratory_ci95_pp": (100*np.quantile(boots[k][:, i], [.025, .975])).tolist()}
                 for k, r in enumerate(ROLES)}}
     return {"model": model, "paired_seeds": 4, "endpoints": result,
-            "scope": DECLARATION["scope"], "simultaneous_family_size": len(MODELS)*len(ENDPOINTS),
+            "scope": declaration["scope"], "simultaneous_family_size": family_size,
             "exploratory_extension": True, "independent_observations_are_seeds": True}
