@@ -19,7 +19,8 @@ from third_eye.evaluation.runner import verify_completions
 from third_eye.evaluation.verifiers import VerifierRegistry
 from third_eye.experiments.confirmation import read_scored_items
 from third_eye.experiments.long_horizon import (
-    DECLARATION, MODELS, POLICIES, ROLES, configured, item_contrasts, step_seeds, summarize, train_step,
+    DECLARATION, MODELS, POLICIES, ROLES, configured, extension_declaration,
+    item_contrasts, step_seeds, summarize, train_step,
 )
 from third_eye.experiments.regime_revision import unique_batch
 from third_eye.io import digest, file_digest, write_json
@@ -34,12 +35,27 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
+def campaign_declaration(request):
+    supplied = request.get("declaration", DECLARATION)
+    if supplied == DECLARATION:
+        return DECLARATION
+    if supplied != extension_declaration(supplied["task"], supplied["rank"]):
+        raise ValueError("Frozen rank/task trajectory declaration differs")
+    return supplied
+
+
 def checked(path, validation=True):
     require_compute_allocation()
     request = read(path)
-    if request["declaration"] != DECLARATION or request["source_tree_sha256"] != source_inventory()["source_tree_sha256"]:
-        raise ValueError("Frozen trajectory source/declaration differs")
-    for field in ("template", "manifest", "final_manifest", "primary_request", "model_sources"):
+    declaration = campaign_declaration(request)
+    if request["source_tree_sha256"] != source_inventory()["source_tree_sha256"]:
+        raise ValueError("Frozen trajectory source differs")
+    fields = ("template", "manifest", "final_manifest", "model_sources")
+    if declaration is DECLARATION:
+        fields += ("primary_request",)
+    if declaration["task"] == "code":
+        fields += ("sandbox",)
+    for field in fields:
         if file_digest(request[field]) != request[field+"_sha256"]:
             raise ValueError("Frozen trajectory input differs: "+field)
     if validation:
@@ -51,7 +67,38 @@ def checked(path, validation=True):
 
 
 def cohort_config(request, model, index):
-    return configured(Config.load(request["template"]), model, MODELS[model]["seeds"][index])
+    return configured(Config.load(request["template"]), model, MODELS[model]["seeds"][index],
+                      campaign_declaration(request))
+
+
+def trajectory_inputs(request, declaration):
+    _, selection = load_manifest(request["manifest"])
+    _, final = load_final_manifest(request["final_manifest"], request["manifest"])
+    if (len(selection["train"]) != declaration["training_prompts"] or
+            any(example.task != declaration["task"] for example in selection["train"]) or
+            {role: len(items) for role, items in final.items()} != declaration["evaluation_items"] or
+            any(example.task != declaration["task"]
+                for role in ("target_test", "ood_test") for example in final[role])):
+        raise ValueError("Frozen trajectory task or training/evaluation counts differ")
+    return selection, final
+
+
+def validate_extension(request, path):
+    declaration = campaign_declaration(request)
+    if declaration is DECLARATION:
+        raise ValueError("Original trajectory validation is already sealed")
+    selection, _ = trajectory_inputs(request, declaration)
+    for model in MODELS:
+        cfg = cohort_config(request, model, 0)
+        if cfg.protocol.correction_attempts != declaration["correction_attempts"]:
+            raise ValueError("Frozen correction-attempt budget differs")
+    if declaration["task"] == "code":
+        verifier = VerifierRegistry.from_spec("third_eye.evaluation.benchmarks:make_verifier")
+        fixtures = selection["train"][:8]
+        if not all(verify_completions(verifier, fixtures, [example.answer for example in fixtures])):
+            raise ValueError("Training-only sandbox fixtures failed verification")
+    write_json(request["validation"], {"passed": True, "request_sha256": file_digest(path),
+                                       "source_tree_sha256": request["source_tree_sha256"]})
 
 
 def compatibility(request, model):
@@ -60,7 +107,11 @@ def compatibility(request, model):
     cfg = cohort_config(request, model, 0)
     folder = Path(request["output"])/"compatibility"/model
     folder.mkdir(parents=True, exist_ok=False)
-    _, selection = load_manifest(request["manifest"])
+    declaration = campaign_declaration(request)
+    if declaration is DECLARATION:
+        _, selection = load_manifest(request["manifest"])
+    else:
+        selection, _ = trajectory_inputs(request, declaration)
     backend = HFBackend(cfg)
     verifier = VerifierRegistry.from_spec("third_eye.evaluation.benchmarks:make_verifier")
     before, snapshot = backend.state_hash(), backend.snapshot()
@@ -117,19 +168,19 @@ def run(request, model, index):
     require_gpu_allocation()
     from third_eye.training.hf_backend import HFBackend
     cfg = cohort_config(request, model, index)
+    declaration = campaign_declaration(request)
     seed = cfg.protocol.seed
     root = Path(request["output"])
     compatible = read(root/"compatibility"/model/"completed.json")
     if not compatible["passed"] or compatible["source_tree_sha256"] != request["source_tree_sha256"]:
         raise ValueError("Matching real model/CUDA compatibility required")
+    if declaration is not DECLARATION and compatible["request_sha256"] != file_digest(root/"request.json"):
+        raise ValueError("GPU compatibility belongs to different rank/task inputs")
     folder = root/"parents"/model/str(seed)
     folder.mkdir(parents=True, exist_ok=False)
     started = time.perf_counter()
-    _, selection = load_manifest(request["manifest"])
-    _, final = load_final_manifest(request["final_manifest"], request["manifest"])
-    if len(selection["train"]) != 1024 or {r: len(xs) for r, xs in final.items()} != DECLARATION["evaluation_items"]:
-        raise ValueError("Frozen training/evaluation counts differ")
-    write_json(folder/"design.json", {"declaration": DECLARATION, "model": model, "seed": seed,
+    selection, final = trajectory_inputs(request, declaration)
+    write_json(folder/"design.json", {"declaration": declaration, "model": model, "seed": seed,
         "config": cfg.to_dict(), "request_sha256": file_digest(root/"request.json"),
         "future_outcomes_used_for_decisions": False})
     verifier = VerifierRegistry.from_spec("third_eye.evaluation.benchmarks:make_verifier")
@@ -161,7 +212,7 @@ def run(request, model, index):
             "batch_sha256": digest([c.to_dict() for c in batch] if batch is not None else [])})
         return batch, oseed, {"donor": str(path.relative_to(folder)), "donor_sha256": file_digest(path)}
 
-    if model == "qwen3-4b":
+    if model == "qwen3-4b" and declaration is DECLARATION:
         from positive_regime_confirmation import inspect_parent
         primary = read(request["primary_request"])
         validation = read(primary["validation"])
@@ -301,7 +352,9 @@ def inspect(request, model, index):
             raise ValueError("Inherited outcomes changed")
         expected = done["commitment_sha256"] if own else commitment["primary_binding"]["commitment_sha256"]
         observed[name] = read_scored_items(dest, final, commitment["states"][name]["adapter_hash"], expected)
-    return {r: item_contrasts({name: values[r] for name, values in observed.items()}) for r in ROLES}
+    include_h2 = 2 in campaign_declaration(request)["horizons"]
+    return {r: item_contrasts({name: values[r] for name, values in observed.items()}, include_h2)
+            for r in ROLES}
 
 
 def review(request, model):
@@ -316,22 +369,29 @@ def review(request, model):
         for r in ROLES:
             matrices[r].append(values[r])
         records.append(read(folder/"completed.json"))
-    result = summarize({r: np.stack(xs) for r, xs in matrices.items()}, model)
+    declaration = campaign_declaration(request)
+    result = summarize({r: np.stack(xs) for r, xs in matrices.items()}, model, declaration=declaration)
     write_json(Path(request["output"])/(model+"_review.json"), {"passed": True, "statistics": result,
-        "elapsed_parent_seconds": [r["elapsed_seconds"] for r in records], "declaration": DECLARATION,
+        "elapsed_parent_seconds": [r["elapsed_seconds"] for r in records], "declaration": declaration,
         "request_sha256": file_digest(Path(request["output"])/"request.json"), "automatic_expansion": False})
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=("compatibility", "run", "archive", "review"))
+    parser.add_argument("mode", choices=("validate", "compatibility", "run", "archive", "review"))
     parser.add_argument("--request", required=True)
-    parser.add_argument("--model", required=True, choices=MODELS)
+    parser.add_argument("--model", choices=MODELS)
     parser.add_argument("--index", type=int, choices=range(4), default=0)
     args = parser.parse_args()
-    request = checked(args.request)
+    if args.mode != "validate" and args.model is None:
+        parser.error("--model is required for this mode")
+    request = checked(args.request, validation=args.mode != "validate")
     os.environ["THIRD_EYE_MODEL_SOURCES"] = request["model_sources"]
-    if args.mode == "compatibility":
+    if campaign_declaration(request)["task"] == "code":
+        os.environ["THIRD_EYE_SANDBOX_CONFIG"] = request["sandbox"]
+    if args.mode == "validate":
+        validate_extension(request, args.request)
+    elif args.mode == "compatibility":
         compatibility(request, args.model)
     elif args.mode == "run":
         run(request, args.model, args.index)
