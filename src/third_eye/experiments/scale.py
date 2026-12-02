@@ -1,7 +1,9 @@
 """Frozen paired-horizon scale checks and lossless checkpoint retention."""
+import errno
 import gzip
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
 
@@ -137,10 +139,13 @@ def compact_checkpoints(parent):
                 continue
             sha = file_digest(item)
             if sha in shared:
-                import os
-
                 temporary = item.with_suffix(item.suffix + ".link")
-                os.link(shared[sha], temporary)
+                try:
+                    os.link(shared[sha], temporary)
+                except OSError as error:
+                    if error.errno not in {errno.EPERM, errno.EACCES, errno.ENOTSUP, errno.EXDEV, errno.ENOSYS}:
+                        raise
+                    continue  # The already verified tokenizer copy stays in place.
                 temporary.replace(item)
             else:
                 shared[sha] = item
