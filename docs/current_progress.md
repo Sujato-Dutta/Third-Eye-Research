@@ -1,5 +1,220 @@
 # Third Eye: current execution progress
 
+## December 4, launcher and adapter geometry complete
+
+The two-node check `3632010` passed. Both nodes reached the shared
+launcher and reported all three A100 lanes. At 09:14 IST, 21 jobs were
+pending. Ten were eligible and waiting for GPU priority. The other
+11 were waiting on dependencies.
+
+Archive validation `3635586` passed for all 13 transferred archives.
+Geometry job `3635589` completed on 20 Qwen math parents with three
+draws each. The exploratory within-parent correlations with the response
+gap were **0.09** for update alignment (95% interval **−0.21 to 0.27**)
+and **−0.006** for the difference in update norm (95% interval **−0.20
+to 0.38**). Both intervals include zero. The remaining 13-seed token-loss
+job `3635587` is eligible and its final review `3635588` waits for it.
+
+## December 3, pilot decision and final diagnostic submissions
+
+Both CPU reviews completed ahead of the tentative start estimates. The
+best development utility gains were **+0.18 pp** for Llama math and
+**+0.33 pp** for Qwen code. Neither met the predeclared **+1.00 pp**
+threshold. The qualification job stopped before any 12-seed replication
+GPU jobs could start.
+
+All 13 endpoint archives arrived. Slurm accepted archive validation
+`3635586`, the remaining 13-seed token-loss job `3635587`, the full
+review `3635588`, and the saved-adapter geometry analysis `3635589`.
+The rank study has 61 two-update runs and 47 paired longer trajectories
+remaining. The two-node launcher check is still pending.
+
+## December 3, development GPU jobs complete
+
+The Llama math screens (`3625438`, `3625439`) and the Qwen code screen
+(`3625734`) completed. Slurm provisionally estimates **21:45 IST** for
+their CPU reviews, which determine recipe eligibility. The conditional
+12-seed replication awaits that decision.
+
+The first token-loss batch (`3625432`) completed in 9 minutes 7 seconds
+and wrote all seven receipts. Eleven of the 13 additional endpoint
+archives have arrived. The interrupted twelfth upload has resumed and
+the submission watcher is running.
+
+At 10:00 IST, 27 jobs were pending. The two CPU reviews and two-node
+launcher validation `3632010` were eligible; the other 24 awaited
+dependencies. Slurm gave no start estimate for the launcher validation.
+
+## December 2, corrected rank jobs submitted
+
+CPU recovery verified the saved rank-32 Qwen3-4B math results for seeds
+`2026102502`–`2026102504`, including every scored item and all 14
+retained tensors per seed. The rank-16 Qwen code pilot also passed
+recovery. None of these completed runs is scheduled for training again.
+
+The old multi-node job used the batch node's private Slurm spool path
+to launch on all five nodes. Four nodes could not open that path. The new
+launcher uses a shared scratch path, and its two-node routing check
+`3632010` precedes production. The storage compatibility code preserves
+tokenizer copies when hard links are unavailable. It runs outside the
+frozen scientific release.
+
+Slurm accepted the [replacement rank queue](rank_sensitivity_20261129.md)
+for 61 two-update runs and 47 paired five-update trajectories. The
+conditional matched replication now uses the retention fix in jobs
+`3632035`–`3632038` with review `3632039`. The Llama math and Qwen code
+development screens retain their existing jobs and thresholds. At the
+17:17 IST check, the routing job and the development screens were
+waiting for GPU priority.
+
+## December 1, 22:39 IST, shared storage cleanup
+
+After explicit approval, the Vista `motion_code-master/results/` folder
+was removed from the shared TACC `/work` filesystem. The follow-up quota
+check confirmed **357.9 GiB of 1,024 GiB used (34.95%)**, down from
+941.5 GiB. The directory check confirmed that the TSLibrary results and
+checkpoints, Physics Modal, and Third Eye results directories are present.
+
+## December 1, evening archival diagnosis and storage audit
+
+The full pilot log shows that `3622378` finished training and scoring,
+then failed at `os.link` while deduplicating identical tokenizer files.
+Lonestar6 scratch rejected the operation. Slurm canceled the two code
+preflights, their dependent arrays, and their reviews before allocation.
+CPU job `3629348` verifies the sealed pilot results and retained tensors
+without moving or deleting any pilot files. The repository archiver now
+keeps individual tokenizer copies when hard links are unavailable.
+Frozen cluster releases still need the compatibility fix before reuse.
+
+At 21:36 IST, the TACC quota report showed 941.5 GB of 1,024 GB on `/work`,
+155.6 GB on `/scratch`, and 5.0 GB of 10.0 GB on `/home1`. The user's
+Lonestar6 `/work` subdirectory was empty. The shared `/work` quota also
+covers the Vista folders `motion_code-master` and `third_eye_results`.
+A read-only file inventory is queued as `3629345`.
+
+## December 1, 21:18 IST
+
+The five-node rank-32 math job `3622417` was running for 1 hour 48 minutes
+at the live check. The rank-16 Qwen3-4B code trajectory pilot `3622378`
+failed after 1 hour 25 minutes. Its detailed Slurm logs are requested.
+The Qwen code development screen for the matched replication is a separate
+job, `3625734`, and still waits for GPU priority, as do the Llama math
+development screens and the seven-seed token-loss job.
+
+Two of the 13 endpoint archives have complete transfer receipts. The
+third resumed at 116 MB of 261 MB. The remaining token-loss measurements
+and the LoRA geometry analysis depend on the checked archive transfer.
+
+## December 1, response audit and cluster validation complete
+
+Lonestar6 jobs `3625732` and `3625733` completed successfully. The 20-seed
+Qwen3-4B math audit puts the matched continuation increment gap at
+**−2.03 percentage points** (ordinary paired 95% interval **[−3.02, −1.03]**).
+Overlapping repairs contribute **−3.68 pp**, and the continuing checkpoint
+undoing first-update fixes contributes **−1.11 pp**. Recovery and other
+item transitions offset part of these losses. The audit describes this
+cohort and recipe.
+
+The Llama math and Qwen code development screens and the seven-seed
+token-loss job are waiting for GPU priority. The matched confirmation is
+waiting on the development screens and recipe qualification. Slurm gave
+no start estimate. The checkpoint upload interrupted on November 30
+was requeued for resume on December 1.
+
+## November 30, matched replication submitted
+
+[Matched replication and diagnostics](matched_replication_20261130.md)
+are staged on Lonestar6. Slurm accepted the saved-data component audit
+(`3625732`), input validation and Qwen code development screen
+(`3625733`–`3625735`), and one conditional 12-seed confirmation
+(`3625736`–`3625741`). The confirmation depends on the existing four-seed
+Llama math screen and the Qwen code screen. If neither qualifies, the
+dependent GPU jobs are canceled before allocation.
+
+The allocation reported 4,927 SUs before these submissions. The new
+matched program requests at most 180 GPU SUs. The remaining token-loss
+and geometry jobs wait for the endpoint transfers.
+
+## November 30, rank scope and matched response audit
+
+The [active rank study](rank_sensitivity_20261129.md) now covers ranks 16
+and 32. Pending rank-8 work was canceled before allocation, and its
+mixed jobs were replaced with the retained scope. There are 64 short
+runs and 48 paired trajectories queued. The GPU wall-time reservation
+decreased by about 2,070 SUs.
+
+The [matched response audit](matched_response_audit_20261130.md) finished
+on all 20 seeds in CPU job **3625415**. On jointly missed GSM8K items,
+the native continuation repaired 22.78% and the direct update repaired
+19.25%. Items repaired by the first update contribute the largest negative
+component of the aggregate response gap.
+
+GPU job **3625432** is queued to measure exact-token loss on seven seeds
+whose adapters are already on Lonestar6. The remaining 13 seeds require
+the archived endpoint adapters from DGX. CPU validation **3625437**
+passed for the development-only Llama-3.2-3B recipe screen. Its four seeds
+are grouped in jobs **3625438** and **3625439**, with review **3625440**
+depending on both. These jobs are eligible and waiting on GPU priority.
+
+## November 30, 11:34 IST
+
+Lonestar6 GPU preflights **3622413–3622415** passed for all five backbones
+in the short study and for Llama-3.2-3B in the longer study. All 208 new
+research runs remain queued. Thirteen standard GPU jobs are eligible and
+waiting on scheduler priority. Nineteen GPU jobs or array elements are
+waiting on dependencies. The Qwen3-4B rank-16 code pilot **3622378** is
+eligible. Slurm shows no start estimate for any eligible job. No new
+production run has started or failed. The allocation reports **4,933 SUs**.
+
+## November 29, full rank and horizon follow-up submitted
+
+Lonestar6 accepted the full [LoRA rank and horizon schedule](rank_sensitivity_20261129.md).
+It covers 128 new two-update runs and 80 new paired trajectories through
+update five. CPU validation and checksum-verified staging for Llama-3.2-3B
+and SmolLM3-3B passed. GPU checks and dependent runs are queued. The
+original rank-16 short cohort and math trajectories are complete.
+
+## November 29, code and LoRA rank follow-up
+
+The rank-16 math study covered four backbones and four paired seeds per
+backbone. It scored updates 3 and 5 from each five-update trajectory, with
+the update-2 checkpoints also retained. The follow-up scores updates 2, 3,
+and 5 from the same run for code using the frozen MBPP, HumanEval, and
+MMLU manifests. It uses the same four backbones and seed grid, the same
+paired learning-rate policies, and the same update recipe. The planned
+rank comparisons use ranks 8, 16, and 32 with alpha set to twice the rank.
+
+The initial Lonestar6 validation job **3622373** found that the isolated
+runtime could not resolve the system Python symlink. Slurm canceled its
+dependent GPU job **3622374** before allocation. CPU job **3622377** passed
+all five task–rank input checks with the standalone Python runtime mounted
+read-only. GPU job **3622378** is the first rank-16 Qwen3-4B code trajectory.
+It is eligible and waiting on GPU priority. It checks real model and
+adapter compatibility before training. Its runtime and correction yield
+will inform the remaining submissions.
+
+## November 29, final overlap review
+
+CPU job **3615345** completed successfully at 09:25 IST after 42 seconds.
+All 12 seeds and 94 checkpoint evaluations were included. The first
+update improved average utility by **+2.36 pp** (95% CI [+1.44, +3.28]).
+The prespecified low-minus-high overlap interaction was **+0.15 pp**
+(95% CI [−0.38, +0.68]). The native sequential arm differed by **−0.02 pp**
+between low and high overlap (95% CI [−0.50, +0.46]).
+
+In the 10 matched seeds, the medium-overlap sequential endpoint scored
+**+0.55 pp** above the pooled control (descriptive 95% CI [+0.08, +1.04]).
+The primary contrast gives no clear evidence that the tested arithmetic
+overlap levels explain the diminishing returns observed in the earlier
+fixed-donor experiment. The release ended at the prespecified analysis.
+
+## November 29, 08:59 IST
+
+The last scoring job **3615344** completed successfully after 6 h 43 min.
+All 12 seeds and all 94 checkpoint evaluations are complete. Final review
+**3615345** is waiting for CPU resources. Slurm tentatively lists a
+12:04 IST start.
+
 ## November 28, 10:36 IST
 
 Nine of the 12 seeds have finished scoring, covering 67 of 94
