@@ -1,5 +1,64 @@
 # Third Eye: current execution progress
 
+## December 5, all original rank-16 math trajectory audits complete
+
+CPU job `3642757` completed on the 12 remaining archived mathematics
+trajectories. At update five, the equal-role contributions from repairs
+and breaks relative to the starting checkpoint were **+6.69 and −4.95 pp**
+for Qwen3-4B, **+3.69 and −19.77 pp** for Llama-3.2-3B, and **+5.07 and
+−19.84 pp** for Llama-3.1-8B.
+
+The Llama-3.2-3B half-rate branch gained **+6.70 pp** over the native
+branch at update five. Fewer breaks contributed **+5.56 pp** and
+additional repairs contributed **+1.15 pp**. This decomposes the
+observed policy contrast, whose branches generate their own later data.
+
+At 10:11 IST, 31 jobs were pending. Eleven were eligible and waiting
+for GPU priority, including the batch-size pilot, token-loss job and
+rank production. Twenty awaited dependencies.
+
+## December 4, archived math and pilot item audits submitted
+
+Lonestar6 accepted CPU job `3642757` for the original rank-16 math
+trajectories of Qwen3-4B, Llama-3.2-3B and Llama-3.1-8B. The export
+checked the original file inventory, checkpoint commitments and score
+hashes before transferring the binary verdicts. The audit covers
+updates 1, 3 and 5 and decomposes the half-rate policy contrast.
+
+CPU job `3642751` waits for the batch-size screen review, then reports
+repairs and breaks separately on target, OOD and retention items. The
+screen uses eight optimizer steps per arm, with 64 total example
+presentations and a 0.5% tolerance on supervised-token exposure.
+
+## December 4, 17:33 IST, batch validation and first trajectory audit passed
+
+Batch-size validation `3642140` passed for the four saved development
+pools and their baseline scores. The 8-vs.-32 GPU screen `3642141`
+awaits GPU priority. At this check, 30 jobs were pending: 11 eligible
+for GPUs and 19 waiting on dependencies. The remaining rank and
+token-loss GPU jobs had no estimated start times.
+
+The archived trajectory audit `3642160` verified four Qwen3-8B math
+parents. At update five, repairs of initially missed items contribute
+**+4.93 pp** and breaks of initially solved items **−8.57 pp**.
+The net is **−3.64 pp** (ordinary paired 95% interval **−7.08 to
++0.17 pp**). The decomposition describes this four-seed cohort.
+
+## December 4, matched batch width and trajectory audits queued
+
+[The 8-vs.-32 example Llama math screen](batch_width_20261204.md) reuses
+four development correction pools at matched optimizer steps and a
+0.5% maximum difference in supervised-token exposure. CPU validation
+`3642140`, GPU screen `3642141`, and review `3642142` are submitted.
+Qualification `3642143` applies the previously declared gain and
+retention rule before releasing the four confirmation batches
+`3642144`–`3642147` and review `3642148`.
+
+CPU job `3642160` audits repairs and regressions in the archived
+rank-16 Qwen3-8B math trajectories. Jobs `3642161` and `3642162`
+apply the same item-level accounting to the new rank-32 math and
+rank-16/32 code cohorts after their trajectory reviews.
+
 ## December 4, launcher and adapter geometry complete
 
 The two-node check `3632010` passed. Both nodes reached the shared
