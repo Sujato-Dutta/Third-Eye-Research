@@ -8,8 +8,8 @@ import pytest
 from third_eye.config import Config
 from third_eye.data.schema import Correction, Example
 from third_eye.experiments.long_horizon import (
-    DECLARATION, ENDPOINTS, MODELS, ROLES, configured, item_contrasts, learning_rate,
-    step_seeds, summarize, train_step,
+    DECLARATION, ENDPOINTS, H2_ENDPOINTS, MODELS, ROLES, configured, extension_declaration,
+    item_contrasts, learning_rate, step_seeds, summarize, train_step,
 )
 from third_eye.io import digest, file_digest, write_json
 
@@ -43,6 +43,24 @@ def test_paired_endpoints_and_non_independence_of_generations():
     assert report["paired_seeds"] == 4 and report["simultaneous_family_size"] == 32
     assert report["endpoints"]["native_h5_minus_h1"]["mean_pp"] == -50
     assert report == summarize(matrices, "qwen3-4b", draws=200)
+
+
+@pytest.mark.parametrize("rank", [8, 16, 32])
+def test_code_extension_preserves_trajectory_budget_and_scores_t2_t3_t5(rank):
+    declaration = extension_declaration("code", rank)
+    spec = MODELS["qwen3-4b"]
+    cfg = configured(Config(), "qwen3-4b", spec["seeds"][0], declaration)
+    assert declaration["models"] == MODELS and declaration["horizons"] == [2, 3, 5]
+    assert (cfg.training.rank, cfg.training.alpha, cfg.training.max_steps) == (rank, 2*rank, 25)
+    assert cfg.protocol.depth == 5 and cfg.protocol.candidate_size == 8
+    values = {state: [0, 1] for state in ("m0", "m1", "native_t2", "mitigated_t2",
+                                          "native_t3", "mitigated_t3", "native_t5", "mitigated_t5")}
+    values["native_t2"] = [1, 1]
+    effects = item_contrasts(values, include_h2=True)
+    results = summarize({role: np.stack([effects]*4) for role in ROLES},
+                        "qwen3-4b", draws=100, declaration=declaration)
+    assert results["endpoints"]["native_h2_gain"]["mean_pp"] == 50
+    assert results["simultaneous_family_size"] == 4 * (len(ENDPOINTS) + len(H2_ENDPOINTS))
 
 
 def test_terminal_is_absorbing_and_no_duplicate_training_examples():
