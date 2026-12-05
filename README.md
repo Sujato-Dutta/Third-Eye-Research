@@ -63,7 +63,7 @@ CPU verification and archival work overlapping GPU inference.
 
 ## Implementation
 
-- Verif self-corrections, K=3 matched candidates, cumulative adapters,
+- Verified self-corrections, K=3 matched candidates, cumulative adapters,
   exact rollback, H=1/H=2 branch labels, and accepted-checkpoint recovery.
 - Immutable GSM8K/MBPP development splits; MATH-500/HumanEval final-only
   evaluation; a fixed MMLU retention anchor; raw-prompt and near-duplicate audits.
