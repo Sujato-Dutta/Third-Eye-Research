@@ -9,7 +9,7 @@ import sys
 import ls6_runtime as runtime
 
 
-def retained_weights(folder, commitment):
+def retained_weights(folder, commitment, expected_count=11):
     records = []
     for name in sorted(commitment['states']):
         state_path = folder / 'checkpoints' / name / 'state.json'
@@ -34,8 +34,8 @@ def retained_weights(folder, commitment):
                 raise ValueError(f'Compressed checkpoint checksum differs: {packed}')
             records.append({'original': str(raw.relative_to(folder)), 'original_sha256': expected,
                             'archive': str(packed.relative_to(folder)), 'archive_sha256': runtime.sha(packed)})
-    if len(records) != 11:
-        raise ValueError('Expected all eleven checkpoint tensors')
+    if len(records) != expected_count:
+        raise ValueError(f'Expected all {expected_count} checkpoint tensors')
     return records
 
 
