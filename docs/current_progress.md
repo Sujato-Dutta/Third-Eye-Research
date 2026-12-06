@@ -1,5 +1,25 @@
 # Third Eye: current execution progress
 
+## December 6, token-loss review complete and rank production started
+
+Jobs `3635587` and `3635588` completed. Across all 20 Qwen3-4B math
+parents and 60 identical-batch continuation comparisons, training loss
+fell by **0.159 nats/token** from the updated checkpoint and **0.168**
+from the original checkpoint. The paired difference in loss reduction
+was **−0.0094 nats/token** (95% CI **−0.0158 to −0.0034**). The updated
+checkpoint also had lower absolute loss before and after fitting the
+same batch.
+
+Rank-32 math job `3632013` launched on all four nodes. It started all
+11 planned workers. One Llama-3.1-8B worker stopped before training
+after a shared output-directory creation race. The common directories
+are now pre-created and the affected seed is queued as `3646780`.
+The math review waits for that retry and the other short math batch.
+
+At 09:52 IST, Slurm provisionally estimated that five additional
+rank and horizon batches would start between 14:08 and 17:27 IST.
+The Llama 8-vs.-32 pilot still had no start estimate.
+
 ## December 5, all original rank-16 math trajectory audits complete
 
 CPU job `3642757` completed on the 12 remaining archived mathematics
