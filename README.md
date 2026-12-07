@@ -58,7 +58,7 @@ the existing paper results remain unchanged.
 The [longer-horizon extension](docs/long_horizon_20261109.md) adds four paired
 seeds per backbone for Qwen3-4B, Llama-3.2-3B, Qwen3-8B and Llama-3.1-8B. Each
 trajectory provides both T=3 and T=5 scores. Its [DGX execution chain](docs/long_horizon_execution_20261109.md)
-uses the additional account while the primary confirmation continues, with
+uses the extra account while the primary confirmation continues, with
 CPU verification and archival work overlapping GPU inference.
 
 ## Implementation
