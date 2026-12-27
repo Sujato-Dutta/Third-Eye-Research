@@ -1,0 +1,580 @@
+{
+  "complete_frozen_cohort": true,
+  "equal_role": {
+    "changed_correctness": {
+      "ci95_pp": [
+        -3.0937699529380964,
+        -1.2923338598264698
+      ],
+      "mean_pp": -2.1868219689790243
+    },
+    "response_gap": {
+      "ci95_pp": [
+        -3.016543697531668,
+        -1.02162107005781
+      ],
+      "mean_pp": -2.030677606535886
+    },
+    "unchanged_correctness": {
+      "ci95_pp": [
+        -0.18037543312286772,
+        0.5511093206231303
+      ],
+      "mean_pp": 0.15614436244313878
+    }
+  },
+  "power_scope": "Uses archived S-D variance as a proxy. Re-estimate with the relevant pilot contrast.",
+  "reps": 5000,
+  "roles": {
+    "ood_test": {
+      "eligible_seed_item_pairs": 4675,
+      "leave_one_seed_out": [
+        {
+          "eligible_items": 240,
+          "seed": 2026110900,
+          "shared_error_advantage_without_seed_pp": 2.142051860202931
+        },
+        {
+          "eligible_items": 233,
+          "seed": 2026110901,
+          "shared_error_advantage_without_seed_pp": 2.078643253789584
+        },
+        {
+          "eligible_items": 228,
+          "seed": 2026110902,
+          "shared_error_advantage_without_seed_pp": 2.1137845738700247
+        },
+        {
+          "eligible_items": 231,
+          "seed": 2026110903,
+          "shared_error_advantage_without_seed_pp": 2.062706270627063
+        },
+        {
+          "eligible_items": 233,
+          "seed": 2026110904,
+          "shared_error_advantage_without_seed_pp": 2.0561308719795885
+        },
+        {
+          "eligible_items": 234,
+          "seed": 2026110905,
+          "shared_error_advantage_without_seed_pp": 2.139157847331682
+        },
+        {
+          "eligible_items": 226,
+          "seed": 2026110906,
+          "shared_error_advantage_without_seed_pp": 2.0304188207087734
+        },
+        {
+          "eligible_items": 231,
+          "seed": 2026110907,
+          "shared_error_advantage_without_seed_pp": 2.115211521152115
+        },
+        {
+          "eligible_items": 235,
+          "seed": 2026110908,
+          "shared_error_advantage_without_seed_pp": 1.861861861861862
+        },
+        {
+          "eligible_items": 240,
+          "seed": 2026110909,
+          "shared_error_advantage_without_seed_pp": 2.0443442314919205
+        },
+        {
+          "eligible_items": 241,
+          "seed": 2026110910,
+          "shared_error_advantage_without_seed_pp": 2.1575702901819276
+        },
+        {
+          "eligible_items": 225,
+          "seed": 2026110911,
+          "shared_error_advantage_without_seed_pp": 1.9325842696629214
+        },
+        {
+          "eligible_items": 224,
+          "seed": 2026110912,
+          "shared_error_advantage_without_seed_pp": 2.022017524151876
+        },
+        {
+          "eligible_items": 230,
+          "seed": 2026110913,
+          "shared_error_advantage_without_seed_pp": 1.987251593550806
+        },
+        {
+          "eligible_items": 241,
+          "seed": 2026110914,
+          "shared_error_advantage_without_seed_pp": 2.2101939557961208
+        },
+        {
+          "eligible_items": 237,
+          "seed": 2026110915,
+          "shared_error_advantage_without_seed_pp": 2.0730058584948177
+        },
+        {
+          "eligible_items": 243,
+          "seed": 2026110916,
+          "shared_error_advantage_without_seed_pp": 2.0231648616125155
+        },
+        {
+          "eligible_items": 239,
+          "seed": 2026110917,
+          "shared_error_advantage_without_seed_pp": 2.1415689810640215
+        },
+        {
+          "eligible_items": 228,
+          "seed": 2026110918,
+          "shared_error_advantage_without_seed_pp": 1.9114009444569373
+        },
+        {
+          "eligible_items": 236,
+          "seed": 2026110919,
+          "shared_error_advantage_without_seed_pp": 1.967410077344747
+        }
+      ],
+      "per_draw": [
+        {
+          "changed_correctness_pp": -2.42,
+          "draw": 0,
+          "response_gap_pp": -1.6,
+          "shared_error_advantage_pp": 2.37433155,
+          "shared_error_ci95_pp": [
+            0.71407978,
+            4.16767117
+          ],
+          "unchanged_correctness_pp": 0.82,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": -2.4,
+          "draw": 1,
+          "response_gap_pp": -2.26,
+          "shared_error_advantage_pp": 1.68983957,
+          "shared_error_ci95_pp": [
+            0.16053072,
+            3.29827421
+          ],
+          "unchanged_correctness_pp": 0.14,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": -2.25,
+          "draw": 2,
+          "response_gap_pp": -1.73,
+          "shared_error_advantage_pp": 2.09625668,
+          "shared_error_ci95_pp": [
+            0.53742147,
+            3.61817138
+          ],
+          "unchanged_correctness_pp": 0.52,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": -2.35666667,
+          "draw": "mean",
+          "response_gap_pp": -1.86333333,
+          "shared_error_advantage_pp": 2.05347594,
+          "shared_error_ci95_pp": [
+            0.82217025,
+            3.34534286
+          ],
+          "unchanged_correctness_pp": 0.49333333,
+          "valid_bootstrap_reps": 5000
+        }
+      ],
+      "proxy_power": [
+        {
+          "minimum_effect_80pct_power_pp": 2.0806100790008193,
+          "power_at_1_5_pp": 0.5054,
+          "proxy_ci_half_width_pp": 1.4560062026669294,
+          "seed_count": 12
+        },
+        {
+          "minimum_effect_80pct_power_pp": 1.9012622701109514,
+          "power_at_1_5_pp": 0.5922,
+          "proxy_ci_half_width_pp": 1.334850822277271,
+          "seed_count": 16
+        },
+        {
+          "minimum_effect_80pct_power_pp": 1.8141299212963684,
+          "power_at_1_5_pp": 0.6274,
+          "proxy_ci_half_width_pp": 1.2714053984292188,
+          "seed_count": 20
+        }
+      ],
+      "unique_eligible_items": 260
+    },
+    "retention_test": {
+      "eligible_seed_item_pairs": 6574,
+      "leave_one_seed_out": [
+        {
+          "eligible_items": 332,
+          "seed": 2026110900,
+          "shared_error_advantage_without_seed_pp": 0.5446972124319127
+        },
+        {
+          "eligible_items": 329,
+          "seed": 2026110901,
+          "shared_error_advantage_without_seed_pp": 0.5390979450226848
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110902,
+          "shared_error_advantage_without_seed_pp": 0.43227665706051865
+        },
+        {
+          "eligible_items": 325,
+          "seed": 2026110903,
+          "shared_error_advantage_without_seed_pp": 0.5120819331092974
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110904,
+          "shared_error_advantage_without_seed_pp": 0.5176646387021027
+        },
+        {
+          "eligible_items": 333,
+          "seed": 2026110905,
+          "shared_error_advantage_without_seed_pp": 0.5608075628905622
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110906,
+          "shared_error_advantage_without_seed_pp": 0.46963389902871167
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110907,
+          "shared_error_advantage_without_seed_pp": 0.5336748852598996
+        },
+        {
+          "eligible_items": 325,
+          "seed": 2026110908,
+          "shared_error_advantage_without_seed_pp": 0.5334186803221849
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110909,
+          "shared_error_advantage_without_seed_pp": 0.4536236524709147
+        },
+        {
+          "eligible_items": 329,
+          "seed": 2026110910,
+          "shared_error_advantage_without_seed_pp": 0.46970910061382437
+        },
+        {
+          "eligible_items": 330,
+          "seed": 2026110911,
+          "shared_error_advantage_without_seed_pp": 0.47512278453982487
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110912,
+          "shared_error_advantage_without_seed_pp": 0.5550218806702957
+        },
+        {
+          "eligible_items": 330,
+          "seed": 2026110913,
+          "shared_error_advantage_without_seed_pp": 0.533845825325646
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110914,
+          "shared_error_advantage_without_seed_pp": 0.5069911409969046
+        },
+        {
+          "eligible_items": 328,
+          "seed": 2026110915,
+          "shared_error_advantage_without_seed_pp": 0.48564414558650865
+        },
+        {
+          "eligible_items": 327,
+          "seed": 2026110916,
+          "shared_error_advantage_without_seed_pp": 0.5122458780214503
+        },
+        {
+          "eligible_items": 330,
+          "seed": 2026110917,
+          "shared_error_advantage_without_seed_pp": 0.4804612427930813
+        },
+        {
+          "eligible_items": 329,
+          "seed": 2026110918,
+          "shared_error_advantage_without_seed_pp": 0.5124099279423538
+        },
+        {
+          "eligible_items": 331,
+          "seed": 2026110919,
+          "shared_error_advantage_without_seed_pp": 0.5125740829729296
+        }
+      ],
+      "per_draw": [
+        {
+          "changed_correctness_pp": 0.18066406,
+          "draw": 0,
+          "response_gap_pp": -0.00488281,
+          "shared_error_advantage_pp": 0.56282324,
+          "shared_error_ci95_pp": [
+            -0.16203112,
+            1.35853828
+          ],
+          "unchanged_correctness_pp": -0.18554688,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": 0.21484375,
+          "draw": 1,
+          "response_gap_pp": 0.01953125,
+          "shared_error_advantage_pp": 0.50197749,
+          "shared_error_ci95_pp": [
+            -0.23788484,
+            1.25886522
+          ],
+          "unchanged_correctness_pp": -0.1953125,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": 0.13183594,
+          "draw": 2,
+          "response_gap_pp": -0.05859375,
+          "shared_error_advantage_pp": 0.45634317,
+          "shared_error_ci95_pp": [
+            -0.26784158,
+            1.21720808
+          ],
+          "unchanged_correctness_pp": -0.19042969,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": 0.17578125,
+          "draw": "mean",
+          "response_gap_pp": -0.01464844,
+          "shared_error_advantage_pp": 0.50704797,
+          "shared_error_ci95_pp": [
+            -0.11731375,
+            1.18350661
+          ],
+          "unchanged_correctness_pp": -0.19042969,
+          "valid_bootstrap_reps": 5000
+        }
+      ],
+      "proxy_power": [
+        {
+          "minimum_effect_80pct_power_pp": 1.0063273817300298,
+          "power_at_1_5_pp": 0.9894,
+          "proxy_ci_half_width_pp": 0.7095684410428136,
+          "seed_count": 12
+        },
+        {
+          "minimum_effect_80pct_power_pp": 0.9719297082656746,
+          "power_at_1_5_pp": 0.9924,
+          "proxy_ci_half_width_pp": 0.6759150646467696,
+          "seed_count": 16
+        },
+        {
+          "minimum_effect_80pct_power_pp": 0.9337267097348927,
+          "power_at_1_5_pp": 0.9962,
+          "proxy_ci_half_width_pp": 0.6622851122344424,
+          "seed_count": 20
+        }
+      ],
+      "unique_eligible_items": 335
+    },
+    "target_test": {
+      "eligible_seed_item_pairs": 1801,
+      "leave_one_seed_out": [
+        {
+          "eligible_items": 97,
+          "seed": 2026110900,
+          "shared_error_advantage_without_seed_pp": 3.8145539906103285
+        },
+        {
+          "eligible_items": 94,
+          "seed": 2026110901,
+          "shared_error_advantage_without_seed_pp": 3.3782464362429216
+        },
+        {
+          "eligible_items": 99,
+          "seed": 2026110902,
+          "shared_error_advantage_without_seed_pp": 3.603603603603604
+        },
+        {
+          "eligible_items": 91,
+          "seed": 2026110903,
+          "shared_error_advantage_without_seed_pp": 3.333333333333334
+        },
+        {
+          "eligible_items": 89,
+          "seed": 2026110904,
+          "shared_error_advantage_without_seed_pp": 3.4462616822429912
+        },
+        {
+          "eligible_items": 91,
+          "seed": 2026110905,
+          "shared_error_advantage_without_seed_pp": 3.6452241715399616
+        },
+        {
+          "eligible_items": 86,
+          "seed": 2026110906,
+          "shared_error_advantage_without_seed_pp": 3.47910592808552
+        },
+        {
+          "eligible_items": 84,
+          "seed": 2026110907,
+          "shared_error_advantage_without_seed_pp": 3.4750533876917107
+        },
+        {
+          "eligible_items": 88,
+          "seed": 2026110908,
+          "shared_error_advantage_without_seed_pp": 3.6972173574625415
+        },
+        {
+          "eligible_items": 87,
+          "seed": 2026110909,
+          "shared_error_advantage_without_seed_pp": 3.2672112018669783
+        },
+        {
+          "eligible_items": 88,
+          "seed": 2026110910,
+          "shared_error_advantage_without_seed_pp": 3.755594473633003
+        },
+        {
+          "eligible_items": 84,
+          "seed": 2026110911,
+          "shared_error_advantage_without_seed_pp": 3.572121918074161
+        },
+        {
+          "eligible_items": 87,
+          "seed": 2026110912,
+          "shared_error_advantage_without_seed_pp": 3.3255542590431744
+        },
+        {
+          "eligible_items": 89,
+          "seed": 2026110913,
+          "shared_error_advantage_without_seed_pp": 3.7577881619937696
+        },
+        {
+          "eligible_items": 89,
+          "seed": 2026110914,
+          "shared_error_advantage_without_seed_pp": 3.660436137071651
+        },
+        {
+          "eligible_items": 91,
+          "seed": 2026110915,
+          "shared_error_advantage_without_seed_pp": 3.54775828460039
+        },
+        {
+          "eligible_items": 102,
+          "seed": 2026110916,
+          "shared_error_advantage_without_seed_pp": 3.315675887777124
+        },
+        {
+          "eligible_items": 85,
+          "seed": 2026110917,
+          "shared_error_advantage_without_seed_pp": 3.5936285936285937
+        },
+        {
+          "eligible_items": 93,
+          "seed": 2026110918,
+          "shared_error_advantage_without_seed_pp": 3.454332552693209
+        },
+        {
+          "eligible_items": 87,
+          "seed": 2026110919,
+          "shared_error_advantage_without_seed_pp": 3.578374173473357
+        }
+      ],
+      "per_draw": [
+        {
+          "changed_correctness_pp": -4.50341168,
+          "draw": 0,
+          "response_gap_pp": -4.67399545,
+          "shared_error_advantage_pp": 2.94280955,
+          "shared_error_ci95_pp": [
+            -0.85181867,
+            6.76872817
+          ],
+          "unchanged_correctness_pp": -0.17058378,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": -4.36694466,
+          "draw": 1,
+          "response_gap_pp": -4.44655042,
+          "shared_error_advantage_pp": 3.33148251,
+          "shared_error_ci95_pp": [
+            -0.44756023,
+            7.06727363
+          ],
+          "unchanged_correctness_pp": -0.07960576,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": -4.26838514,
+          "draw": 2,
+          "response_gap_pp": -3.52160728,
+          "shared_error_advantage_pp": 4.33092726,
+          "shared_error_ci95_pp": [
+            0.2392894,
+            8.61086162
+          ],
+          "unchanged_correctness_pp": 0.74677786,
+          "valid_bootstrap_reps": 5000
+        },
+        {
+          "changed_correctness_pp": -4.37958049,
+          "draw": "mean",
+          "response_gap_pp": -4.21405105,
+          "shared_error_advantage_pp": 3.53507311,
+          "shared_error_ci95_pp": [
+            0.99880083,
+            6.26737742
+          ],
+          "unchanged_correctness_pp": 0.16552944,
+          "valid_bootstrap_reps": 5000
+        }
+      ],
+      "proxy_power": [
+        {
+          "minimum_effect_80pct_power_pp": 4.321742561472034,
+          "power_at_1_5_pp": 0.1546,
+          "proxy_ci_half_width_pp": 3.01741846496701,
+          "seed_count": 12
+        },
+        {
+          "minimum_effect_80pct_power_pp": 3.9989132236181426,
+          "power_at_1_5_pp": 0.1732,
+          "proxy_ci_half_width_pp": 2.797521400207658,
+          "seed_count": 16
+        },
+        {
+          "minimum_effect_80pct_power_pp": 3.8343761830659977,
+          "power_at_1_5_pp": 0.1898,
+          "proxy_ci_half_width_pp": 2.71006682183777,
+          "seed_count": 20
+        }
+      ],
+      "unique_eligible_items": 154
+    }
+  },
+  "seeds": [
+    2026110900,
+    2026110901,
+    2026110902,
+    2026110903,
+    2026110904,
+    2026110905,
+    2026110906,
+    2026110907,
+    2026110908,
+    2026110909,
+    2026110910,
+    2026110911,
+    2026110912,
+    2026110913,
+    2026110914,
+    2026110915,
+    2026110916,
+    2026110917,
+    2026110918,
+    2026110919
+  ]
+}

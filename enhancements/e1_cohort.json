@@ -1,0 +1,10 @@
+{
+  "selection": "All three remaining complete Lonestar6 positive parents and the lowest-numbered complete migrated parent. Selected by file availability before examining seed-level outcomes.",
+  "draw": 0,
+  "extension_seeds": [2026110917, 2026110918, 2026110919, 2026110900],
+  "migrated_seed": 2026110900,
+  "target_min_mean_pp": 3.0,
+  "target_min_positive_seeds": 6,
+  "target_loo_strict_lower_pp": 1.5,
+  "ood_min_mean_pp": -1.5
+}
