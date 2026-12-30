@@ -1,0 +1,59 @@
+{
+  "cohorts": [
+    {
+      "approximate_power_vs_zero": {
+        "2.5": 0.2111,
+        "3.0": 0.2913,
+        "3.79": 0.4439
+      },
+      "centered_95pct_error_interval_pp": [
+        -4.028224985876401,
+        3.988635218448324
+      ],
+      "projected_95pct_half_width_pp": 4.008430102162363,
+      "seeds": 16
+    },
+    {
+      "approximate_power_vs_zero": {
+        "2.5": 0.2761,
+        "3.0": 0.3734,
+        "3.79": 0.5463
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.5846084229524884,
+        3.5727774579973812
+      ],
+      "projected_95pct_half_width_pp": 3.5786929404749346,
+      "seeds": 24
+    },
+    {
+      "approximate_power_vs_zero": {
+        "2.5": 0.306,
+        "3.0": 0.4156,
+        "3.79": 0.6008
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.341827780598365,
+        3.456256792982361
+      ],
+      "projected_95pct_half_width_pp": 3.3990422867903627,
+      "seeds": 32
+    }
+  ],
+  "distinct_eligible_items": 139,
+  "e1_review_sha256": "5271b80856cb57895df493e43ef4c2dc21ca06e0f8f012746a389de9cb5a6fc0",
+  "input_sha256": {
+    "2026110900": "4a5a48884992ff493f04c1adb07d31f351d2c6d51ce7126c98038190236ac157",
+    "2026110913": "25cacf5cb9c8b59e8f0e90b47dcd9b8305c35d3c5212d633b9ff48862a2eda3d",
+    "2026110914": "4fbfb85369a47b60a2bc1ee704dfb90021fe331afd00941c77658c88a3572092",
+    "2026110915": "00f19b7f61efc9129f9cf6bb7de58979d177cb43e890ad3eba32e1280a9a7c25",
+    "2026110916": "7eb96391f03b6832b203a33c0918f7588bc7f02771f3005502714643c3b834da",
+    "2026110917": "4c01f3b843b2cf9eacaf1b52a3c0db4dabfb24a06a16909f32b295159b198de5",
+    "2026110918": "9b105cdfe539c7b3d7615a4fb57c705c81e7dacfc478b001884e8997a526fc8f",
+    "2026110919": "1cfde296e8d57beb095abdfd06e0762fa958f12a4033c2cfe0142b73a194eac6"
+  },
+  "method": "Equal seed weights. Resample paired seeds and shared item IDs independently. Centered-error power approximation for a positive lower confidence bound.",
+  "pilot_seed_sd_pp": 4.874873500872596,
+  "planning_only": true,
+  "source_seed_count": 8
+}

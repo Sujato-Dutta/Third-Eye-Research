@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "splits": {
+    "ood_dev": {
+      "count": 256,
+      "examples_hash": "1e2642577b33f36336cd365205d6da172306e3c30ae0c1f34dc322caa09ca608",
+      "path": "ood_dev.jsonl",
+      "sha256": "a50429f427a15eb9776610af67a83f27e9f7fe1bf53987cf588c7889caf04611"
+    },
+    "retention_dev": {
+      "count": 512,
+      "examples_hash": "0d650277c3e75f1de03f98b7268e4d0ef14ead18812249e2a807e2c60e6d506c",
+      "path": "retention_dev.jsonl",
+      "sha256": "9e3869dfd9f315b38a67557204ec4dfb085b19692e65dc37b91cd30d5b6fca73"
+    },
+    "target_dev": {
+      "count": 256,
+      "examples_hash": "328bf0170123a0fcf64826e10d42c1ef6852c38910362e78a9e0de2fc9ee7b40",
+      "path": "target_dev.jsonl",
+      "sha256": "016d77d45e796f798d4b305b37b94e8452a39786edabb9c8b1e61fcb8086e97f"
+    },
+    "train": {
+      "count": 1024,
+      "examples_hash": "4fac647000c7cafd4f5406c0405660f53dedbaecd99467248a15c42795985dd3",
+      "path": "train.jsonl",
+      "sha256": "aa8b0291eff92a28c59bb62209519ac8571547d82347fbcf0255169161a0d3f7"
+    }
+  }
+}

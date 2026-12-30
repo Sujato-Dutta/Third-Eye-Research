@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "selection_hash": "155b671a6f8bb03f82b42f40020a7f650127875a92dc9acf14cd2e18e2a7eec4",
+  "splits": {
+    "ood_test": {
+      "count": 500,
+      "path": "ood_test.jsonl",
+      "sha256": "f34f52cbbafea0f938a9c09fe4dc70739932aa3dba704759cdb712af19adea87"
+    },
+    "retention_test": {
+      "count": 1024,
+      "path": "retention_test.jsonl",
+      "sha256": "e349becde2c2ae242f47be98db6d2a9362fc9df33f248c49d37dd64101013165"
+    },
+    "target_test": {
+      "count": 1319,
+      "path": "target_test.jsonl",
+      "sha256": "a417127736ae35632c7e82e767030723023a97116d51c915d55f3e13e8e1b40e"
+    }
+  }
+}

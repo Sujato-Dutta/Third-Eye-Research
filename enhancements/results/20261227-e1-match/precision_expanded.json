@@ -1,0 +1,509 @@
+{
+  "cohorts": [
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.2696,
+        "3.0": 0.36695,
+        "3.79": 0.53425
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.2696,
+        "3.0": 0.36695,
+        "3.79": 0.53425
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.60551573787131,
+        3.675369322551961
+      ],
+      "evaluation_pool": 1319,
+      "mean_projected_shared_errors_per_seed": 91.625,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 3.6404425302116357,
+      "projected_eligible_union_draws": 139,
+      "seeds": 24
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.29735,
+        "3.0": 0.4029,
+        "3.79": 0.58665
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.29735,
+        "3.0": 0.4029,
+        "3.79": 0.58665
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.3976519255082422,
+        3.3799166447732993
+      ],
+      "evaluation_pool": 1319,
+      "mean_projected_shared_errors_per_seed": 91.625,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 3.388784285140771,
+      "projected_eligible_union_draws": 139,
+      "seeds": 32
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.3173,
+        "3.0": 0.4358,
+        "3.79": 0.62435
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.3173,
+        "3.0": 0.4358,
+        "3.79": 0.62435
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.2543924713113506,
+        3.311352328909205
+      ],
+      "evaluation_pool": 2500,
+      "mean_projected_shared_errors_per_seed": 173.36241007194243,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 3.2828724001102776,
+      "projected_eligible_union_draws": 263,
+      "seeds": 16
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.3988,
+        "3.0": 0.54055,
+        "3.79": 0.74425
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.3988,
+        "3.0": 0.54055,
+        "3.79": 0.74425
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.847442615246779,
+        2.757988289907081
+      ],
+      "evaluation_pool": 3500,
+      "mean_projected_shared_errors_per_seed": 243.23471223021582,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.8027154525769298,
+      "projected_eligible_union_draws": 369,
+      "seeds": 20
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.49905,
+        "3.0": 0.65395,
+        "3.79": 0.84585
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.49915,
+        "3.0": 0.65415,
+        "3.79": 0.846
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.49946168978445,
+        2.513469101820598
+      ],
+      "evaluation_pool": 4500,
+      "mean_projected_shared_errors_per_seed": 312.4478417266187,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.506465395802524,
+      "projected_eligible_union_draws": 474,
+      "seeds": 24
+    }
+  ],
+  "distinct_eligible_items": 139,
+  "e1_review_sha256": "5271b80856cb57895df493e43ef4c2dc21ca06e0f8f012746a389de9cb5a6fc0",
+  "frontier_sensitivity": [
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4599,
+        "3.0": 0.60965,
+        "3.79": 0.80725
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.4599,
+        "3.0": 0.60965,
+        "3.79": 0.80725
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.619492827571883,
+        2.602014608870459
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 520.7464028776978,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.6107537182211713,
+      "projected_eligible_union_draws": 790,
+      "seeds": 16
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.40435,
+        "3.0": 0.54565,
+        "3.79": 0.7462
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.40435,
+        "3.0": 0.54565,
+        "3.79": 0.7462
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.8418662616989274,
+        2.8866369387191995
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 306.51528776978415,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.864251600209063,
+      "projected_eligible_union_draws": 465,
+      "seeds": 16
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.5047,
+        "3.0": 0.66455,
+        "3.79": 0.8612
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.53745,
+        "3.0": 0.6954,
+        "3.79": 0.8794
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.3918953500491504,
+        2.4156591589579417
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 520.7464028776978,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.403777254503546,
+      "projected_eligible_union_draws": 790,
+      "seeds": 20
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4638,
+        "3.0": 0.61405,
+        "3.79": 0.809
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.4638,
+        "3.0": 0.61405,
+        "3.79": 0.809
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.6196744378457955,
+        2.628963120984988
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 306.51528776978415,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.6243187794153915,
+      "projected_eligible_union_draws": 465,
+      "seeds": 20
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.5002,
+        "3.0": 0.66225,
+        "3.79": 0.86375
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.53915,
+        "3.0": 0.69725,
+        "3.79": 0.8824
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.3866249767508907,
+        2.314663966970511
+      ],
+      "evaluation_pool": 6000,
+      "mean_projected_shared_errors_per_seed": 416.59712230215825,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.3506444718607007,
+      "projected_eligible_union_draws": 632,
+      "seeds": 24
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4726,
+        "3.0": 0.62585,
+        "3.79": 0.82095
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.4726,
+        "3.0": 0.62585,
+        "3.79": 0.82095
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.584068670765319,
+        2.604071401332269
+      ],
+      "evaluation_pool": 6000,
+      "mean_projected_shared_errors_per_seed": 254.44064748201438,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.594070036048794,
+      "projected_eligible_union_draws": 386,
+      "seeds": 24
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.50245,
+        "3.0": 0.6708,
+        "3.79": 0.8729
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.5907,
+        "3.0": 0.747,
+        "3.79": 0.9117
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.2526181926077906,
+        2.2771987199602717
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 520.7464028776978,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.264908456284031,
+      "projected_eligible_union_draws": 790,
+      "seeds": 24
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.5011,
+        "3.0": 0.65715,
+        "3.79": 0.84715
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.5193,
+        "3.0": 0.6736,
+        "3.79": 0.8562
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.4459264861898533,
+        2.499377844436214
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 306.51528776978415,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.4726521653130336,
+      "projected_eligible_union_draws": 465,
+      "seeds": 24
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.49385,
+        "3.0": 0.6635,
+        "3.79": 0.8717
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.60595,
+        "3.0": 0.7624,
+        "3.79": 0.9242
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.174699384768769,
+        2.1872889197143985
+      ],
+      "evaluation_pool": 6500,
+      "mean_projected_shared_errors_per_seed": 451.533273381295,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.180994152241584,
+      "projected_eligible_union_draws": 685,
+      "seeds": 28
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4984,
+        "3.0": 0.6574,
+        "3.79": 0.85035
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.50655,
+        "3.0": 0.66455,
+        "3.79": 0.8541
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.477525610686308,
+        2.4823967591183522
+      ],
+      "evaluation_pool": 6500,
+      "mean_projected_shared_errors_per_seed": 271.5791366906475,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.47996118490233,
+      "projected_eligible_union_draws": 412,
+      "seeds": 28
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.49705,
+        "3.0": 0.67575,
+        "3.79": 0.88305
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.6265,
+        "3.0": 0.7874,
+        "3.79": 0.93475
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.1402856049255456,
+        2.1113843711020928
+      ],
+      "evaluation_pool": 6000,
+      "mean_projected_shared_errors_per_seed": 416.59712230215825,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.1258349880138194,
+      "projected_eligible_union_draws": 632,
+      "seeds": 32
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4947,
+        "3.0": 0.6591,
+        "3.79": 0.8575
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.5422,
+        "3.0": 0.70265,
+        "3.79": 0.88335
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.3522498433393624,
+        2.409597746194636
+      ],
+      "evaluation_pool": 6000,
+      "mean_projected_shared_errors_per_seed": 254.44064748201438,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.380923794766999,
+      "projected_eligible_union_draws": 386,
+      "seeds": 32
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4978,
+        "3.0": 0.6907,
+        "3.79": 0.8986
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.68805,
+        "3.0": 0.83805,
+        "3.79": 0.96015
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.0079656660404948,
+        2.0001638714750114
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 520.7464028776978,
+      "new_item_relative_eligible_yield": 1.0,
+      "projected_95pct_half_width_pp": 2.004064768757753,
+      "projected_eligible_union_draws": 790,
+      "seeds": 32
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.4962,
+        "3.0": 0.66575,
+        "3.79": 0.86885
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.5773,
+        "3.0": 0.73825,
+        "3.79": 0.9093
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.2636605719000404,
+        2.3205701853296485
+      ],
+      "evaluation_pool": 7500,
+      "mean_projected_shared_errors_per_seed": 306.51528776978415,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.2921153786148443,
+      "projected_eligible_union_draws": 465,
+      "seeds": 32
+    }
+  ],
+  "input_sha256": {
+    "2026110900": "4a5a48884992ff493f04c1adb07d31f351d2c6d51ce7126c98038190236ac157",
+    "2026110913": "25cacf5cb9c8b59e8f0e90b47dcd9b8305c35d3c5212d633b9ff48862a2eda3d",
+    "2026110914": "4fbfb85369a47b60a2bc1ee704dfb90021fe331afd00941c77658c88a3572092",
+    "2026110915": "00f19b7f61efc9129f9cf6bb7de58979d177cb43e890ad3eba32e1280a9a7c25",
+    "2026110916": "7eb96391f03b6832b203a33c0918f7588bc7f02771f3005502714643c3b834da",
+    "2026110917": "4c01f3b843b2cf9eacaf1b52a3c0db4dabfb24a06a16909f32b295159b198de5",
+    "2026110918": "9b105cdfe539c7b3d7615a4fb57c705c81e7dacfc478b001884e8997a526fc8f",
+    "2026110919": "1cfde296e8d57beb095abdfd06e0762fa958f12a4033c2cfe0142b73a194eac6"
+  },
+  "lower_yield_sensitivity": [
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.30235,
+        "3.0": 0.4081,
+        "3.79": 0.5843
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.30235,
+        "3.0": 0.4081,
+        "3.79": 0.5843
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.428458615725623,
+        3.5952136088604054
+      ],
+      "evaluation_pool": 2500,
+      "mean_projected_shared_errors_per_seed": 132.49370503597123,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 3.511836112293014,
+      "projected_eligible_union_draws": 201,
+      "seeds": 16
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.34185,
+        "3.0": 0.46705,
+        "3.79": 0.66965
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.34185,
+        "3.0": 0.46705,
+        "3.79": 0.66965
+      },
+      "centered_95pct_error_interval_pp": [
+        -3.099635716176304,
+        3.040534512353288
+      ],
+      "evaluation_pool": 3500,
+      "mean_projected_shared_errors_per_seed": 167.42985611510792,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 3.070085114264796,
+      "projected_eligible_union_draws": 254,
+      "seeds": 20
+    },
+    {
+      "approximate_power_full_primary_endpoint": {
+        "2.5": 0.41285,
+        "3.0": 0.55645,
+        "3.79": 0.76075
+      },
+      "approximate_power_vs_zero": {
+        "2.5": 0.41285,
+        "3.0": 0.55645,
+        "3.79": 0.76075
+      },
+      "centered_95pct_error_interval_pp": [
+        -2.7923266127255952,
+        2.772854853975276
+      ],
+      "evaluation_pool": 4500,
+      "mean_projected_shared_errors_per_seed": 202.36600719424462,
+      "new_item_relative_eligible_yield": 0.5,
+      "projected_95pct_half_width_pp": 2.7825907333504354,
+      "projected_eligible_union_draws": 307,
+      "seeds": 24
+    }
+  ],
+  "method": "Equal seed weights. Resample seeds and whole item columns independently, retaining the same eligibility and paired decisions across seeds within each column. Scale item draws by the projected eligible yield. Add the centered errors to fixed effects.",
+  "official_gsm8k_items": 1319,
+  "pilot_seed_sd_pp": 4.874873500872596,
+  "planning_only": true,
+  "source_seed_count": 8
+}

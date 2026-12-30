@@ -1,0 +1,166 @@
+{
+  "draw": 0,
+  "eligibility_and_baseline_verdicts_match": true,
+  "final_manifest_sha256": "b4f9ac82725897e61a1bf84bb0b4bda7885a60ed48e46f86ccb37f6631ac9a8f",
+  "inputs_sha256": {
+    "2026110913": {
+      "full_suite_sha256": "b2616a6caeb73e57c600ad26bc7350168dc22529b6a92f4fb1388a3a8b517453",
+      "shared_error_sha256": "42efb8db138dab7b5005eb5ddc226cf42b19b0d29e26185db70493d87f9dc9be"
+    },
+    "2026110914": {
+      "full_suite_sha256": "8ff7af767daba66989ff3090483a5f95be94a1abc2e9938619001f099647f878",
+      "shared_error_sha256": "a514e0ac6d829b45c413aff487295adc5400a6f61a6888903cbdb1b6462da0ee"
+    },
+    "2026110915": {
+      "full_suite_sha256": "acf8b29669ee4b9dafe66503b4630a91604a1f37067b196096bcc9be876e5baf",
+      "shared_error_sha256": "8fa1397f3fdb1cc545924ace6d1d050f7ff8f197f6c9efef33833bbee87a87e9"
+    }
+  },
+  "roles": {
+    "ood_test": {
+      "eligible_seed_item_pairs": 708,
+      "full_batch_equal_seed_advantage_pp": 0.5843789242168312,
+      "full_batch_pooled_advantage_pp": 0.5649717514124294,
+      "seeds": [
+        {
+          "direct_repairs": 11,
+          "eligible_items": 230,
+          "full_batch_advantage_pp": 1.7391304347826086,
+          "full_batch_only_repairs": [
+            "math500:test:489",
+            "math500:test:491"
+          ],
+          "full_batch_transplant_repairs": 15,
+          "seed": 2026110913,
+          "shared_batch_advantage_pp": 2.1739130434782608,
+          "shared_batch_only_repairs": [
+            "math500:test:173",
+            "math500:test:267",
+            "math500:test:311"
+          ],
+          "shared_batch_transplant_repairs": 16
+        },
+        {
+          "direct_repairs": 20,
+          "eligible_items": 241,
+          "full_batch_advantage_pp": -0.8298755186721992,
+          "full_batch_only_repairs": [
+            "math500:test:61",
+            "math500:test:92",
+            "math500:test:233",
+            "math500:test:267",
+            "math500:test:297",
+            "math500:test:360",
+            "math500:test:489"
+          ],
+          "full_batch_transplant_repairs": 18,
+          "seed": 2026110914,
+          "shared_batch_advantage_pp": -1.6597510373443984,
+          "shared_batch_only_repairs": [
+            "math500:test:120",
+            "math500:test:238",
+            "math500:test:246",
+            "math500:test:302",
+            "math500:test:354"
+          ],
+          "shared_batch_transplant_repairs": 16
+        },
+        {
+          "direct_repairs": 16,
+          "eligible_items": 237,
+          "full_batch_advantage_pp": 0.8438818565400844,
+          "full_batch_only_repairs": [
+            "math500:test:33",
+            "math500:test:279",
+            "math500:test:360"
+          ],
+          "full_batch_transplant_repairs": 18,
+          "seed": 2026110915,
+          "shared_batch_advantage_pp": 1.2658227848101267,
+          "shared_batch_only_repairs": [
+            "math500:test:83",
+            "math500:test:158",
+            "math500:test:276",
+            "math500:test:354"
+          ],
+          "shared_batch_transplant_repairs": 19
+        }
+      ],
+      "shared_batch_equal_seed_advantage_pp": 0.5933282636479963,
+      "shared_batch_pooled_advantage_pp": 0.5649717514124294,
+      "verdict_flips": 24
+    },
+    "target_test": {
+      "eligible_seed_item_pairs": 269,
+      "full_batch_equal_seed_advantage_pp": 4.811293575338519,
+      "full_batch_pooled_advantage_pp": 4.83271375464684,
+      "seeds": [
+        {
+          "direct_repairs": 17,
+          "eligible_items": 89,
+          "full_batch_advantage_pp": 3.3707865168539324,
+          "full_batch_only_repairs": [
+            "gsm8k:test:577",
+            "gsm8k:test:680",
+            "gsm8k:test:852",
+            "gsm8k:test:1012",
+            "gsm8k:test:1094",
+            "gsm8k:test:1227"
+          ],
+          "full_batch_transplant_repairs": 20,
+          "seed": 2026110913,
+          "shared_batch_advantage_pp": -2.247191011235955,
+          "shared_batch_only_repairs": [
+            "gsm8k:test:12"
+          ],
+          "shared_batch_transplant_repairs": 15
+        },
+        {
+          "direct_repairs": 17,
+          "eligible_items": 89,
+          "full_batch_advantage_pp": 3.3707865168539324,
+          "full_batch_only_repairs": [
+            "gsm8k:test:353",
+            "gsm8k:test:926",
+            "gsm8k:test:1016"
+          ],
+          "full_batch_transplant_repairs": 20,
+          "seed": 2026110914,
+          "shared_batch_advantage_pp": 2.247191011235955,
+          "shared_batch_only_repairs": [
+            "gsm8k:test:162",
+            "gsm8k:test:439"
+          ],
+          "shared_batch_transplant_repairs": 19
+        },
+        {
+          "direct_repairs": 18,
+          "eligible_items": 91,
+          "full_batch_advantage_pp": 7.6923076923076925,
+          "full_batch_only_repairs": [
+            "gsm8k:test:340",
+            "gsm8k:test:814"
+          ],
+          "full_batch_transplant_repairs": 25,
+          "seed": 2026110915,
+          "shared_batch_advantage_pp": 9.89010989010989,
+          "shared_batch_only_repairs": [
+            "gsm8k:test:798",
+            "gsm8k:test:847",
+            "gsm8k:test:997",
+            "gsm8k:test:1019"
+          ],
+          "shared_batch_transplant_repairs": 27
+        }
+      ],
+      "shared_batch_equal_seed_advantage_pp": 3.296703296703297,
+      "shared_batch_pooled_advantage_pp": 3.345724907063197,
+      "verdict_flips": 18
+    }
+  },
+  "seeds": [
+    2026110913,
+    2026110914,
+    2026110915
+  ]
+}

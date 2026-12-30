@@ -1,0 +1,87 @@
+{
+  "batch_size": 32,
+  "max_new_tokens": 512,
+  "roles": {
+    "d0_direct": {
+      "ood_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "ca75f12ff2be2b56d1661db335b90495259b3df1159f21da87451c0c305742ba",
+        "verdict_matches": 32
+      },
+      "retention_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "2fc9de5abdf09fd00c7ba8ae1d25868e7d15d900e9e682eb16b356e631b0724b",
+        "verdict_matches": 32
+      },
+      "target_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "aae0d2807f010f6a3895d21226d200b0ffaff84b03d9d48a223300570c876df2",
+        "verdict_matches": 32
+      }
+    },
+    "d0_native": {
+      "ood_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "ca75f12ff2be2b56d1661db335b90495259b3df1159f21da87451c0c305742ba",
+        "verdict_matches": 32
+      },
+      "retention_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "2fc9de5abdf09fd00c7ba8ae1d25868e7d15d900e9e682eb16b356e631b0724b",
+        "verdict_matches": 32
+      },
+      "target_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "aae0d2807f010f6a3895d21226d200b0ffaff84b03d9d48a223300570c876df2",
+        "verdict_matches": 32
+      }
+    },
+    "m0": {
+      "ood_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "ca75f12ff2be2b56d1661db335b90495259b3df1159f21da87451c0c305742ba",
+        "verdict_matches": 32
+      },
+      "retention_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "2fc9de5abdf09fd00c7ba8ae1d25868e7d15d900e9e682eb16b356e631b0724b",
+        "verdict_matches": 32
+      },
+      "target_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "aae0d2807f010f6a3895d21226d200b0ffaff84b03d9d48a223300570c876df2",
+        "verdict_matches": 32
+      }
+    },
+    "m1": {
+      "ood_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "ca75f12ff2be2b56d1661db335b90495259b3df1159f21da87451c0c305742ba",
+        "verdict_matches": 32
+      },
+      "retention_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "2fc9de5abdf09fd00c7ba8ae1d25868e7d15d900e9e682eb16b356e631b0724b",
+        "verdict_matches": 32
+      },
+      "target_test": {
+        "archived_texts": 32,
+        "exact_text_matches": 32,
+        "item_ids_sha256": "aae0d2807f010f6a3895d21226d200b0ffaff84b03d9d48a223300570c876df2",
+        "verdict_matches": 32
+      }
+    }
+  },
+  "seed": 2026110916
+}

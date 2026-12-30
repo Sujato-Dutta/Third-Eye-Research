@@ -1,0 +1,2583 @@
+{
+  "arm": "signed_permutation",
+  "compute_dtype": "float32",
+  "donor_batch_sha256": "921fba9de7be449c16a03219f212256136581e6faec5ee89dfac79517189cbeb",
+  "draw": 0,
+  "e1_review_sha256": "5271b80856cb57895df493e43ef4c2dc21ca06e0f8f012746a389de9cb5a6fc0",
+  "end_hash": "8f4b94166f8646958510bdd8796a705c9b5e48622dc2530c39289fe34ccdaa4e",
+  "learning_rate": 3e-05,
+  "optimizer": "fresh AdamW",
+  "optimizer_seed": 2026120944,
+  "preflight_sha256": "29efa84416f6634fbce78b50b7bf1a05d0ba7f942836e3ae3e30cb0d51c9abb5",
+  "roles": {
+    "ood_test": [
+      {
+        "d": false,
+        "id": "math500:test:1",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:4",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:7",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:9",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:10",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:11",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:12",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:15",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:18",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:21",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:22",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:24",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:25",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:26",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:33",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:34",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:36",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:41",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:43",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:46",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:50",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:51",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:60",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:61",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:63",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:64",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:67",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:78",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:80",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:82",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:84",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:88",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:90",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:92",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:94",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:95",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:96",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:99",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:100",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:101",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:103",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:104",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:107",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:108",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:109",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:110",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:112",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:114",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:118",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:123",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:126",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:127",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:129",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:134",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:136",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:138",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:143",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:145",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:147",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:149",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:150",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:151",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:152",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:154",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:155",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:156",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:158",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:162",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:163",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:166",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:168",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:170",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:173",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:175",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:177",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:179",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:183",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:184",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:188",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:189",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:194",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:197",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:201",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:202",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:204",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:205",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:213",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:214",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:217",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:219",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:221",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": true,
+        "id": "math500:test:222",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:224",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:228",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:230",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:231",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:232",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:233",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:236",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:237",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:238",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:239",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:240",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:241",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:244",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:245",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:247",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:248",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:249",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:251",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:260",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:264",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:267",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:271",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:272",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:274",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:276",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:279",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:284",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:285",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:286",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:287",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:288",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:289",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:290",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:292",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:294",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:295",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:296",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:297",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:298",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:302",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:303",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:304",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:306",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:307",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:308",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:309",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:311",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:317",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:320",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:323",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:324",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:326",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:327",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:328",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:331",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:332",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:335",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:339",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:340",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:349",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:351",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:352",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:354",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:355",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:356",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:357",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:359",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:361",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:364",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:365",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:371",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:372",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:375",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:376",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:378",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:379",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:380",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:381",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:382",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:388",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:390",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:392",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:394",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:396",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:398",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:400",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:401",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:403",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:408",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:409",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:410",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:412",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:415",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:416",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:419",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:421",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:422",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:423",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:425",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:428",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:429",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:431",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:432",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:435",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:436",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:437",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:444",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:445",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:446",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:448",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:450",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:454",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:456",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:459",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:460",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:461",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:466",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:467",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:468",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:470",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:473",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:474",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:475",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:478",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:481",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:482",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:483",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:484",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:485",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:489",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:490",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:491",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:493",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:494",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:495",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:497",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:498",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:499",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      }
+    ],
+    "target_test": [
+      {
+        "d": false,
+        "id": "gsm8k:test:12",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:62",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:70",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:87",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:89",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:102",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:119",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:147",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:184",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:187",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:205",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:234",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:255",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:304",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:306",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:340",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:353",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:368",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:380",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:406",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:417",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:422",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:423",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:428",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:439",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:454",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:494",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:510",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:530",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:539",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:563",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:570",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:577",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:589",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:590",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:607",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:641",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:649",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:652",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:680",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:752",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:754",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:780",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:782",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:796",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:798",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:806",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:814",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:823",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:830",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:835",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:840",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:847",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:852",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:857",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:880",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:894",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:901",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:923",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:926",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:951",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:952",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:958",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:962",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:984",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:997",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:999",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1001",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1012",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1016",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1028",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1030",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1042",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1046",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1048",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1070",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1084",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1088",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1094",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1147",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1161",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1166",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1227",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1239",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1247",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1251",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1288",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1309",
+        "m0": false,
+        "m1": false,
+        "s": false,
+        "signed_permutation": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1314",
+        "m0": false,
+        "m1": false,
+        "s": true,
+        "signed_permutation": true
+      }
+    ]
+  },
+  "seed": 2026110913,
+  "start_hash": "6e887a6fa0a53922fe4b6a4250916fd7bcfe7c5cb5ff230ec9e0f7540ba5877c",
+  "steps": 25,
+  "training": {
+    "examples": 8,
+    "loss_first": 0.20315054710954428,
+    "loss_last": 0.0621686372323893,
+    "optimizer_steps": 25,
+    "peak_gpu_bytes": 17678647808,
+    "seconds": 159.3841580178123,
+    "seed": 2026120944,
+    "trainable_parameters": 11796480
+  }
+}

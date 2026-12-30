@@ -1,0 +1,653 @@
+{
+  "batch": [
+    {
+      "attempt": 2,
+      "completion": "Let's recalculate the profit step by step, ensuring we correctly account for all revenues and costs.\n\n---\n\n### **1. Revenue from tire repairs:**\n\n- **Price per repair:** $20  \n- **Number of repairs:** 300  \n- **Revenue from tire repairs:**  \n  $$\n  300 \\times 20 = 6000\n  $$\n\n---\n\n### **2. Revenue from complex repairs:**\n\n- **Price per complex repair:** $300  \n- **Number of complex repairs:** 2  \n- **Revenue from complex repairs:**  \n  $$\n  2 \\times 300 = 600\n  $$\n\n---\n\n### **3. Retail shop profit:**\n\n- **Profit from retail shop:** $2000 (already given)\n\n---\n\n### **4. Total revenue:**\n\n- Revenue from tire repairs: $6000  \n- Revenue from complex repairs: $600  \n- Retail shop profit: $2000  \n- **Total revenue:**  \n  $$\n  6000 + 600 + 2000 = 8600\n  $$\n\n---\n\n### **5. Total cost:**\n\n- **Cost of parts for tire repairs:**  \n  $$\n  300 \\times 5 = 1500\n  $$\n- **Cost of parts for complex repairs:**  \n  $$\n  2 \\times 50 = 100\n  $$\n- **Total cost of parts:**  \n  $$\n  1500 + 100 = 1600\n  $$\n- **Fixed expenses (rent and other costs):** $4000  \n- **Total cost:**  \n  $$\n  1600 + 4000 = 5600\n  $$\n\n---\n\n### **6. Total profit:**\n\n- **Total revenue:** $8600  \n- **Total cost:** $5600  \n- **Profit:**  \n  $$\n  8600 - 5600 = 3000\n  $$\n\n#### 3000",
+      "example": {
+        "answer": "From each tire repair, he made 20-5=$<<20-5=15>>15 profit\nSo repairs made him a profit of 15*300=$<<15*300=4500>>4500\nThe two complex repairs each made him 300-50=$<<300-50=250>>250 profit\nSo those added 250*2=$<<250*2=500>>500\nSo his total profit from everything was 4500+500+2000=$<<4500+500+2000=7000>>7000\nSo he made a profit of 7000-4000=$<<7000-4000=3000>>3000\n#### 3000",
+        "difficulty": "long",
+        "id": "gsm8k:train:7455",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Jim decides to open up a bike shop.  The most common repair he does is fixing bike tires.  He charges $20 for this and it cost him $5 in parts.  In one month Jim does 300 of these repairs.  He also does 2 more complex repairs for $300 each and cost $50 in parts.  He also sells $2000 profit worth of things from his retail shop.  If rent and other fixed expense for the shop is $4000 a month how much profit did the shop make?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Jim decides to open up a bike shop.  The most common repair he does is fixing bike tires.  He charges $20 for this and it cost him $5 in parts.  In one month Jim does 300 of these repairs.  He also does 2 more complex repairs for $300 each and cost $50 in parts.  He also sells $2000 profit worth of things from his retail shop.  If rent and other fixed expense for the shop is $4000 a month how much profit did the shop make?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 8,
+      "completion": "Let's go through the problem step by step, carefully tracking the amount of water in the tank at each hour.\n\n---\n\n### Initial Condition:\n- The tank starts with **40 gallons** of water.\n\n---\n\n### Hour 1:\n- Water is lost: **2 gallons**\n- No water is added.\n- Water remaining:  \n  $$\n  40 - 2 = 38 \\text{ gallons}\n  $$\n\n---\n\n### Hour 2:\n- Water is lost: **2 gallons**\n- No water is added.\n- Water remaining:  \n  $$\n  38 - 2 = 36 \\text{ gallons}\n  $$\n\n---\n\n### Hour 3:\n- Water is lost: **2 gallons**\n- **1 gallon is added**\n- Water remaining:  \n  $$\n  36 - 2 + 1 = 35 \\text{ gallons}\n  $$\n\n---\n\n### Hour 4:\n- Water is lost: **2 gallons**\n- **3 gallons are added**\n- Water remaining:  \n  $$\n  35 - 2 + 3 = 36 \\text{ gallons}\n  $$\n\n---\n\n### Final Answer:\n$$\n\\boxed{36}\n$$",
+      "example": {
+        "answer": "Over the four hours, the tank loses 2 * 4 = <<2*4=8>>8 gallons of water.\nHayden adds a total of 1 + 3 = <<1+3=4>>4 gallons of water.\nAt the end of the four hours, there is 40 - 8 + 4 = <<40-8+4=36>>36 gallons of water left in the tank.\n#### 36",
+        "difficulty": "long",
+        "id": "gsm8k:train:1164",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Hayden has a tank with a small hole in the bottom. The tank starts with 40 gallons of water. It loses 2 gallons of water per hour. Hayden does not add any water for the first two hours. He adds 1 gallon of water to the tank in hour three. He adds three gallons of water to the tank in the fourth hour. How much water is left in the tank at the end of the fourth hour?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Hayden has a tank with a small hole in the bottom. The tank starts with 40 gallons of water. It loses 2 gallons of water per hour. Hayden does not add any water for the first two hours. He adds 1 gallon of water to the tank in hour three. He adds three gallons of water to the tank in the fourth hour. How much water is left in the tank at the end of the fourth hour?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "Let's go through the problem again carefully and solve it step by step.\n\n---\n\n### Step 1: Calculate the cost for the first 3 days in the hostel\n\nJimmy stays in a hostel for 3 days, and the cost is **$15 per night**.\n\n$$\n\\text{Cost for 3 days} = 3 \\times 15 = 45 \\text{ dollars}\n$$\n\n---\n\n### Step 2: Calculate the cost for the next 2 days in the cabin\n\nJimmy stays in a cabin for 2 days, and the **total cost per night is $45**, which is shared among **3 people** (Jimmy and 2 friends). \n\nSo, the **cost per person per night** is:\n\n$$\n\\frac{45}{3} = 15 \\text{ dollars per person per night}\n$$\n\nJimmy stays for 2 nights, so:\n\n$$\n\\text{Cost for Jimmy for 2 days} = 2 \\times 15 = 30 \\text{ dollars}\n$$\n\n---\n\n### Step 3: Add the two amounts to find the total cost\n\n$$\n\\text{Total cost} = 45 + 30 = 75 \\text{ dollars}\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{75}\n$$\n\n#### 75",
+      "example": {
+        "answer": "For the first 3 days, he pays 3 * $15 = $<<3*15=45>>45\nThe next 2 days, he and his friends pay $45 * 2 =$<<45*2=90>>90\nJimmy and his 2 friends pay $90 / 3 = $<<90/3=30>>30 each.\nIn total, Jimmy spent $45 + $30 = $<<45+30=75>>75\n#### 75",
+        "difficulty": "long",
+        "id": "gsm8k:train:1834",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "During vacation, Jimmy visits different beaches on an island, so he changes his place of lodging from time to time. The first 3 days he stays in a hostel, where he is charged $15 per night. The fourth and fifth days he stays in a cabin where he shares expenses with 2 of his friends, and they are charged $45 total per night. How much did Jimmy spend on lodging?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "During vacation, Jimmy visits different beaches on an island, so he changes his place of lodging from time to time. The first 3 days he stays in a hostel, where he is charged $15 per night. The fourth and fifth days he stays in a cabin where he shares expenses with 2 of his friends, and they are charged $45 total per night. How much did Jimmy spend on lodging?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "Herman feeds the birds **1/2 cup in the morning** and **1/2 cup in the afternoon** each day.\n\nSo, each day he feeds the birds:\n$$\n\\frac{1}{2} + \\frac{1}{2} = 1 \\text{ cup}\n$$\n\nHe does this for **3 months**: December, January, and February.\n\nTo find the total number of days, we need to consider the actual number of days in each month:\n\n- **December** has **31 days**\n- **January** has **31 days**\n- **February** has **28 days** (assuming it's not a leap year)\n\nSo, the total number of days is:\n$$\n31 + 31 + 28 = 90 \\text{ days}\n$$\n\nNow, multiply the daily amount by the number of days:\n$$\n90 \\times 1 = 90 \\text{ cups}\n$$\n\n#### 90",
+      "example": {
+        "answer": "December has 31 days, January has 31 days and February has 28 days for a total of 31+31+28 = <<31+31+28=90>>90 days\nHe feeds them 1/2 cup in the morning and 1/2 cup in the afternoon for a total of 1/2+1/2 = <<1/2+1/2=1>>1 cup per day\nIf he feeds them 1 cup per day for 90 days then he will need 1*90 = <<1*90=90>>90 cups of birdseed\n#### 90",
+        "difficulty": "short",
+        "id": "gsm8k:train:90",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Herman likes to feed the birds in December, January and February.  He feeds them 1/2 cup in the morning and 1/2 cup in the afternoon.  How many cups of food will he need for all three months?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Herman likes to feed the birds in December, January and February.  He feeds them 1/2 cup in the morning and 1/2 cup in the afternoon.  How many cups of food will he need for all three months?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 4,
+      "completion": "We are given that the number of zombies **doubles every day**, and there are **currently 480 zombies** in the mall. We are asked: **How many days ago were there less than 50 zombies?**\n\n---\n\n### Step 1: Understand the growth pattern\n\nSince the number of zombies **doubles every day**, the number of zombies $ t $ days ago would be:\n\n$$\nN(t) = \\frac{480}{2^t}\n$$\n\nWe want to find the smallest integer $ t $ such that:\n\n$$\n\\frac{480}{2^t} < 50\n$$\n\n---\n\n### Step 2: Solve the inequality\n\n$$\n\\frac{480}{2^t} < 50\n$$\n\nMultiply both sides by $ 2^t $:\n\n$$\n480 < 50 \\cdot 2^t\n$$\n\nDivide both sides by 50:\n\n$$\n9.6 < 2^t\n$$\n\nNow solve for $ t $:\n\n$$\n2^t > 9.6\n$$\n\nTake the base-2 logarithm of both sides:\n\n$$\nt > \\log_2(9.6)\n$$\n\nNow approximate $ \\log_2(9.6) $:\n\n$$\n\\log_2(9.6) \\approx 3.26\n$$\n\nSo:\n\n$$\nt > 3.26\n$$\n\nThe smallest integer greater than 3.26 is **4**.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{4}\n$$\n\n#### 4",
+      "example": {
+        "answer": "First find how many zombies there were one day ago: 480 zombies / 2 = <<480/2=240>>240 zombies\nThen find how many zombies there were two days ago: 240 zombies / 2 = <<240/2=120>>120 zombies\nThen find the number of zombies there were three days ago: 120 zombies / 2 = <<120/2=60>>60 zombies\nThen find the number of zombies there were four days ago: 60 zombies / 2 = <<60/2=30>>30 zombies, which is less than 50, so there were less than 50 zombies 4 days ago.\n#### 4",
+        "difficulty": "short",
+        "id": "gsm8k:train:5418",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "There are 480 zombies in the shopping mall. If the number of zombies doubled every day, how many days ago were there less than 50 zombies in the mall?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "There are 480 zombies in the shopping mall. If the number of zombies doubled every day, how many days ago were there less than 50 zombies in the mall?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 3,
+      "completion": "Let's go through the problem step by step and solve it carefully.\n\n---\n\n### Step 1: Define the unknown  \nLet the original number of slices in the loaf be **$ x $**.\n\n---\n\n### Step 2: Andy ate 3 slices at two different times  \nSo, Andy ate:  \n$$\n3 + 3 = 6 \\text{ slices}\n$$\n\n---\n\n### Step 3: Slices remaining after Andy ate  \n$$\nx - 6\n$$\n\n---\n\n### Step 4: Emma uses 2 slices to make 1 piece of toast  \nShe made **10 pieces of toast**, so she used:  \n$$\n2 \\times 10 = 20 \\text{ slices}\n$$\n\n---\n\n### Step 5: After making toast, she had 1 slice left  \nSo, the total number of slices used for toast and the leftover is:  \n$$\n20 + 1 = 21 \\text{ slices}\n$$\n\n---\n\n### Step 6: Set up the equation  \nThe total number of slices used (for toast and leftover) equals the original number of slices minus the 6 slices Andy ate:  \n$$\nx - 6 = 21\n$$\n\nSolve for $ x $:  \n$$\nx = 21 + 6 = 27\n$$\n\n---\n\n### Final Answer:  \n$$\n\\boxed{27}\n$$\n\n#### 27",
+      "example": {
+        "answer": "Little Andy ate 3 slices 2 times giving a total of 3*2=<<3*2=6>>6 slices of bread\n1 piece of toast bread requires 2 slices of bread so 10 pieces need 10*2=<<10*2=20>>20 slices of bread\nThere is 1 slice of bread left so in total there were 6+20+1=<<6+20+1=27>>27 slices of bread in the loaf\n#### 27",
+        "difficulty": "long",
+        "id": "gsm8k:train:5068",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Emma bought a loaf of bread that had a certain number of slices. Her little cousin Andy ate 3 slices from the bread at two different points in time, and then Emma decided she would make toast with the remaining slices. If she uses 2 slices of bread to make 1 piece of toast bread, how many slices were in the original loaf if she was able to make 10 pieces of toast bread and had 1 slice of bread left?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Emma bought a loaf of bread that had a certain number of slices. Her little cousin Andy ate 3 slices from the bread at two different points in time, and then Emma decided she would make toast with the remaining slices. If she uses 2 slices of bread to make 1 piece of toast bread, how many slices were in the original loaf if she was able to make 10 pieces of toast bread and had 1 slice of bread left?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "We are given a sequence of events involving the distribution of suckers. We will work **backwards** from the end to determine how many suckers **Jen ate**.\n\n---\n\n### Step 1: **Taylor gave the last 5 to Callie**\n\n- Taylor ate 1 sucker.\n- Taylor gave the **last 5** to Callie.\n- So, **Taylor had 1 + 5 = 6** suckers before eating 1 and giving 5 to Callie.\n\n---\n\n### Step 2: **Molly gave the rest to Harmony**\n\n- Molly ate 2 suckers.\n- Molly gave the **rest** to Harmony.\n- So, **Molly had 2 + (what Harmony got)** suckers.\n\nLet\u2019s call the number of suckers **Molly had** = M.\n\nThen:\n- Molly gave M - 2 to Harmony.\n- Harmony kept 3, so she gave (M - 2 - 3) = M - 5 to Taylor.\n\nFrom Step 1, we know Taylor had 6 suckers. So:\n\n$$\nM - 5 = 6 \\Rightarrow M = 11\n$$\n\nSo **Molly had 11 suckers**.\n\n---\n\n### Step 3: **Jen gave half of her suckers to Bailey**\n\n- Jen gave half of her suckers to Bailey.\n- That means **Jen had twice as many as Bailey**.\n\nBut we **do** know that **Molly had 11 suckers**, which came from **Jen's remaining half**.\n\nSo, let\u2019s define:\n\n- Let **Jen have J** suckers.\n- Jen gave half to Bailey: $ \\frac{J}{2} $ to Bailey.\n- Jen ate the other half: $ \\frac{J}{2} $.\n\nSo, **Jen ate $ \\frac{J}{2} $**.\n\nBut we also know that **Molly had 11 suckers**, which came from **Jen's remaining half**.\n\nSo:\n\n$$\n\\frac{J}{2} = 11 \\Rightarrow J = 22\n$$\n\nSo **Jen had 22 suckers**, and **Jen ate 11**.\n\n---\n\n### Final Answer:\n\n#### 11",
+      "example": {
+        "answer": "Taylor received 5 + 1 = <<5+1=6>>6 suckers.\nHarmony was given 3 + 6 = <<3+6=9>>9 suckers.\nMolly received 9 + 2 = <<9+2=11>>11 suckers from Jen.\nJen originally had 11 * 2 = <<11*2=22>>22 suckers.\nJen ate 22 \u2013 11 = <<22-11=11>>11 suckers.\n#### 11",
+        "difficulty": "short",
+        "id": "gsm8k:train:5019",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Sienna gave Bailey half of her suckers. Jen ate half and gave the rest to Molly. Molly ate 2 and gave the rest to Harmony. Harmony kept 3 and passed the remainder to Taylor. Taylor ate one and gave the last 5 to Callie. How many suckers did Jen eat?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Sienna gave Bailey half of her suckers. Jen ate half and gave the rest to Molly. Molly ate 2 and gave the rest to Harmony. Harmony kept 3 and passed the remainder to Taylor. Taylor ate one and gave the last 5 to Callie. How many suckers did Jen eat?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "We are given the following:\n\n- Total number of dishes: **36**\n- Mango salsa is on **3** dishes.\n- Fresh mangoes are in **1/6** of the dishes.\n- Mango jelly is in **1** dish.\n- Oliver **despises mangoes** and **won't eat them**, but he can **pick out mangoes from 2 of the dishes with fresh mango** that he would be willing to try.\n\n---\n\n### Step 1: Find the number of dishes with fresh mangoes\n\nFresh mangoes are in **1/6** of the 36 dishes:\n\n$$\n\\frac{1}{6} \\times 36 = 6 \\text{ dishes}\n$$\n\nSo, **6 dishes** have fresh mangoes.\n\n---\n\n### Step 2: Count the total number of dishes with mangoes\n\nWe are told:\n\n- **3 dishes** have **mango salsa**\n- **6 dishes** have **fresh mangoes**\n- **1 dish** has **mango jelly**\n\nWe are told that **no dish has more than one type of mango**, so we assume these are **distinct** dishes.\n\nSo, total number of dishes with **mangoes** is:\n\n$$\n3 + 6 + 1 = 10 \\text{ dishes}\n$$\n\n---\n\n### Step 3: Subtract the number of dishes with mangoes from the total\n\n$$\n36 - 10 = 26 \\text{ dishes without mangoes}\n$$\n\n---\n\n### Step 4: Account for the 2 dishes with fresh mango that Oliver can pick out\n\nOliver **won't eat** any dish with mangoes, but he can **pick out** **2 of the 6 dishes with fresh mangoes** that he would be willing to try.\n\nSo, he can **try 2 of the 6 fresh mango dishes**.\n\nTherefore, the number of dishes **Oliver can try** is:\n\n$$\n26 + 2 = 28\n$$\n\n---\n\n### Final Answer:\n\n#### 28",
+      "example": {
+        "answer": "There are fresh mangos in 36 / 6 = <<36/6=6>>6 dishes.\nThus, there are 3 + 6 + 1 = <<3+6+1=10>>10 dishes with mango on the buffet.\nOliver can pick the mango out of 2 of the dishes, so there are 10 - 2 = <<10-2=8>>8 dishes he won't eat.\nThus, there are 36 - 8 = <<36-8=28>>28 dishes left for Oliver on the buffet.\n#### 28",
+        "difficulty": "long",
+        "id": "gsm8k:train:5361",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "A restaurant buffet has 36 different dishes available to try. The restaurant features mango salsa on three of its dishes, fresh mangoes in a sixth of its dishes, and mango jelly in one dish. Oliver despises mangoes and won't eat them, but can pick them out of two of the dishes with fresh mango that he would be willing to try. How many dishes are left for Oliver on the buffet?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "A restaurant buffet has 36 different dishes available to try. The restaurant features mango salsa on three of its dishes, fresh mangoes in a sixth of its dishes, and mango jelly in one dish. Oliver despises mangoes and won't eat them, but can pick them out of two of the dishes with fresh mango that he would be willing to try. How many dishes are left for Oliver on the buffet?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "attempt": 3,
+      "completion": "We are given the following information:\n\n- The **base of the hill is 300 meters above the seabed**.\n- This depth (300 meters) is **a quarter of the vertical distance between the riverbed and the peak of the hill**.\n\nLet\u2019s define the vertical distance between the **riverbed and the peak of the hill** as $ D $.\n\nWe are told:\n\n$$\n300 = \\frac{1}{4}D\n$$\n\nTo find $ D $, multiply both sides of the equation by 4:\n\n$$\nD = 300 \\times 4 = 1200\n$$\n\nThis means the **vertical distance from the riverbed to the peak of the hill is 1200 meters**.\n\nSince the **base of the hill is 300 meters above the seabed**, and the **total vertical distance from the riverbed to the peak is 1200 meters**, the **height of the hill** is:\n\n$$\n1200 - 300 = 900\n$$\n\n#### 900",
+      "example": {
+        "answer": "300m is a quarter of the distance from the riverbed to the hill's peak so (1/4)*distance from riverbed to peak = 300m\nMultiplying both sides of the equation by 4 gives the distance from riverbed to peak = 300m*4 = <<300*4=1200>>1200m\nThe height of the hill is the difference between the distance from the riverbed to the hill's peak and the distance from the riverbed to the hill's base which is 1200m-300m = <<1200-300=900>>900m\n#### 900",
+        "difficulty": "short",
+        "id": "gsm8k:train:2891",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "The base of a hill located beside a river is 300m above the seabed. If this depth is a quarter of the vertical distance between the riverbed and the peak of the hill, how high is the hill?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "The base of a hill located beside a river is 300m above the seabed. If this depth is a quarter of the vertical distance between the riverbed and the peak of the hill, how high is the hill?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 8,
+      "completion": "Let's go through the problem step by step, carefully tracking the amount of water in the tank at each hour.\n\n---\n\n### Initial Condition:\n- The tank starts with **40 gallons** of water.\n\n---\n\n### Hour 1:\n- Water is lost: **2 gallons**\n- No water is added.\n- Water remaining:  \n  $$\n  40 - 2 = 38 \\text{ gallons}\n  $$\n\n---\n\n### Hour 2:\n- Water is lost: **2 gallons**\n- No water is added.\n- Water remaining:  \n  $$\n  38 - 2 = 36 \\text{ gallons}\n  $$\n\n---\n\n### Hour 3:\n- Water is lost: **2 gallons**\n- **1 gallon is added**\n- Water remaining:  \n  $$\n  36 - 2 + 1 = 35 \\text{ gallons}\n  $$\n\n---\n\n### Hour 4:\n- Water is lost: **2 gallons**\n- **3 gallons are added**\n- Water remaining:  \n  $$\n  35 - 2 + 3 = 36 \\text{ gallons}\n  $$\n\n---\n\n### Final Answer:\n$$\n\\boxed{36}\n$$",
+      "example": {
+        "answer": "Over the four hours, the tank loses 2 * 4 = <<2*4=8>>8 gallons of water.\nHayden adds a total of 1 + 3 = <<1+3=4>>4 gallons of water.\nAt the end of the four hours, there is 40 - 8 + 4 = <<40-8+4=36>>36 gallons of water left in the tank.\n#### 36",
+        "difficulty": "long",
+        "id": "gsm8k:train:1164",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Hayden has a tank with a small hole in the bottom. The tank starts with 40 gallons of water. It loses 2 gallons of water per hour. Hayden does not add any water for the first two hours. He adds 1 gallon of water to the tank in hour three. He adds three gallons of water to the tank in the fourth hour. How much water is left in the tank at the end of the fourth hour?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Hayden has a tank with a small hole in the bottom. The tank starts with 40 gallons of water. It loses 2 gallons of water per hour. Hayden does not add any water for the first two hours. He adds 1 gallon of water to the tank in hour three. He adds three gallons of water to the tank in the fourth hour. How much water is left in the tank at the end of the fourth hour?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "Sandi had $600. She spent **half of it** at the farmer\u2019s market.\n\n$$\n\\text{Amount Sandi spent} = \\frac{1}{2} \\times 600 = 300\n$$\n\nGillian spent **$150 more than three times Sandi's total spent**.\n\nFirst, calculate three times what Sandi spent:\n\n$$\n3 \\times 300 = 900\n$$\n\nNow add $150:\n\n$$\n900 + 150 = 1050\n$$\n\nSo, Gillian spent **$1050** at the farmer\u2019s market.\n\n#### 1050",
+      "example": {
+        "answer": "Sandi spent 600/2 = <<600/2=300>>300 dollars at the farmer\u2019s market.\nGillian spent 300*3+150 = <<300*3+150=1050>>1050 dollars at the farmer\u2019s market.\n#### 1050",
+        "difficulty": "short",
+        "id": "gsm8k:train:901",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Sandi had $600. She spent half of it at a farmer\u2019s market. Gillian spent $150 more than three times Sandi's total. What is the total that Gillian spent at the farmer\u2019s market?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Sandi had $600. She spent half of it at a farmer\u2019s market. Gillian spent $150 more than three times Sandi's total. What is the total that Gillian spent at the farmer\u2019s market?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 3,
+      "completion": "Let's go through the problem again carefully to ensure accuracy.\n\n---\n\n### **Step 1: Determine how many pizzas are ordered**\n\n- Ruby's **son** eats **pepperoni** \u2192 1 pizza  \n- Ruby's **daughter** eats **sausage** \u2192 1 pizza  \n- Ruby and her **husband** want **black olive and mushroom** \u2192 1 pizza  \n\nSo, total number of pizzas = 1 (son) + 1 (daughter) + 1 (Ruby and husband) = **3 pizzas**\n\n---\n\n### **Step 2: Calculate the cost of the pizzas**\n\n- Each pizza costs **$10.00**  \n- Total pizza cost = 3 \u00d7 $10.00 = **$30.00**\n\n---\n\n### **Step 3: Calculate the cost of toppings**\n\n- The son\u2019s pizza has **1 topping** (pepperoni)  \n- The daughter\u2019s pizza has **1 topping** (sausage)  \n- The pizza for Ruby and her husband has **2 toppings** (black olive and mushroom)  \n\nTotal toppings = 1 + 1 + 2 = **4 toppings**  \n- Each topping costs **$1.00**  \n- Total topping cost = 4 \u00d7 $1.00 = **$4.00**\n\n---\n\n### **Step 4: Add the tip**\n\n- Tip = **$5.00**\n\n---\n\n### **Step 5: Add all the costs together**\n\n- Pizza cost: $30.00  \n- Topping cost: $4.00  \n- Tip: $5.00  \n\nTotal cost = $30.00 + $4.00 + $5.00 = **$39.00**\n\n---\n\n### **Final Answer:**\n\n#### 39.00",
+      "example": {
+        "answer": "Ruby was going to order 1 for her son, 1 for her daughter and 1 to share with her husband. So she needed to order 1+1+1 = <<1+1+1=3>>3 pizzas\nEach pizza cost $10 and she was ordering 3 so that comes to 10*3 = $<<10*3=30.00>>30.00\nShe needed to order pepperoni, sausage, black olive and mushroom, which came to 4 toppings at $1.00 each so 4*1 = $<<4*1=4.00>>4.00 extra for toppings\nThe pizzas cost $30 and $4 for the toppings so the total costs of the pizzas came to 30+4 = $<<30+4=34.00>>34.00\nShe also had to add a $5.00 tip to her current order total of $34.00 so 5+34.00 = $<<5+34=39.00>>39.00 for the total order\n#### 39",
+        "difficulty": "long",
+        "id": "gsm8k:train:4583",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Ruby was going to order pizza for dinner.  Her son would only eat pepperoni pizza.  Her daughter would only eat sausage.  Ruby and her husband wanted black olive and mushroom pizza.  To make life easy, Ruby decided to order an entire pizza for each of her children and she would split one with her husband.  The pizza restaurant charged $10.00 per pizza and $1.00 per topping.  She also needed to add a $5.00 tip.  Including tip, how much would the pizza order cost?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Ruby was going to order pizza for dinner.  Her son would only eat pepperoni pizza.  Her daughter would only eat sausage.  Ruby and her husband wanted black olive and mushroom pizza.  To make life easy, Ruby decided to order an entire pizza for each of her children and she would split one with her husband.  The pizza restaurant charged $10.00 per pizza and $1.00 per topping.  She also needed to add a $5.00 tip.  Including tip, how much would the pizza order cost?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "Let's recalculate the profit step by step, ensuring we correctly account for all revenues and costs.\n\n---\n\n### **1. Revenue from tire repairs:**\n\n- **Price per repair:** $20  \n- **Number of repairs:** 300  \n- **Revenue from tire repairs:**  \n  $$\n  300 \\times 20 = 6000\n  $$\n\n---\n\n### **2. Revenue from complex repairs:**\n\n- **Price per complex repair:** $300  \n- **Number of complex repairs:** 2  \n- **Revenue from complex repairs:**  \n  $$\n  2 \\times 300 = 600\n  $$\n\n---\n\n### **3. Retail shop profit:**\n\n- **Profit from retail shop:** $2000 (already given)\n\n---\n\n### **4. Total revenue:**\n\n- Revenue from tire repairs: $6000  \n- Revenue from complex repairs: $600  \n- Retail shop profit: $2000  \n- **Total revenue:**  \n  $$\n  6000 + 600 + 2000 = 8600\n  $$\n\n---\n\n### **5. Total cost:**\n\n- **Cost of parts for tire repairs:**  \n  $$\n  300 \\times 5 = 1500\n  $$\n- **Cost of parts for complex repairs:**  \n  $$\n  2 \\times 50 = 100\n  $$\n- **Total cost of parts:**  \n  $$\n  1500 + 100 = 1600\n  $$\n- **Fixed expenses (rent and other costs):** $4000  \n- **Total cost:**  \n  $$\n  1600 + 4000 = 5600\n  $$\n\n---\n\n### **6. Total profit:**\n\n- **Total revenue:** $8600  \n- **Total cost:** $5600  \n- **Profit:**  \n  $$\n  8600 - 5600 = 3000\n  $$\n\n#### 3000",
+      "example": {
+        "answer": "From each tire repair, he made 20-5=$<<20-5=15>>15 profit\nSo repairs made him a profit of 15*300=$<<15*300=4500>>4500\nThe two complex repairs each made him 300-50=$<<300-50=250>>250 profit\nSo those added 250*2=$<<250*2=500>>500\nSo his total profit from everything was 4500+500+2000=$<<4500+500+2000=7000>>7000\nSo he made a profit of 7000-4000=$<<7000-4000=3000>>3000\n#### 3000",
+        "difficulty": "long",
+        "id": "gsm8k:train:7455",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Jim decides to open up a bike shop.  The most common repair he does is fixing bike tires.  He charges $20 for this and it cost him $5 in parts.  In one month Jim does 300 of these repairs.  He also does 2 more complex repairs for $300 each and cost $50 in parts.  He also sells $2000 profit worth of things from his retail shop.  If rent and other fixed expense for the shop is $4000 a month how much profit did the shop make?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Jim decides to open up a bike shop.  The most common repair he does is fixing bike tires.  He charges $20 for this and it cost him $5 in parts.  In one month Jim does 300 of these repairs.  He also does 2 more complex repairs for $300 each and cost $50 in parts.  He also sells $2000 profit worth of things from his retail shop.  If rent and other fixed expense for the shop is $4000 a month how much profit did the shop make?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 4,
+      "completion": "We are given that the number of zombies **doubles every day**, and there are **currently 480 zombies** in the mall. We are asked: **How many days ago were there less than 50 zombies?**\n\n---\n\n### Step 1: Understand the growth pattern\n\nSince the number of zombies **doubles every day**, the number of zombies $ t $ days ago would be:\n\n$$\nN(t) = \\frac{480}{2^t}\n$$\n\nWe want to find the smallest integer $ t $ such that:\n\n$$\n\\frac{480}{2^t} < 50\n$$\n\n---\n\n### Step 2: Solve the inequality\n\n$$\n\\frac{480}{2^t} < 50\n$$\n\nMultiply both sides by $ 2^t $:\n\n$$\n480 < 50 \\cdot 2^t\n$$\n\nDivide both sides by 50:\n\n$$\n9.6 < 2^t\n$$\n\nNow solve for $ t $:\n\n$$\n2^t > 9.6\n$$\n\nTake the base-2 logarithm of both sides:\n\n$$\nt > \\log_2(9.6)\n$$\n\nNow approximate $ \\log_2(9.6) $:\n\n$$\n\\log_2(9.6) \\approx 3.26\n$$\n\nSo:\n\n$$\nt > 3.26\n$$\n\nThe smallest integer greater than 3.26 is **4**.\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{4}\n$$\n\n#### 4",
+      "example": {
+        "answer": "First find how many zombies there were one day ago: 480 zombies / 2 = <<480/2=240>>240 zombies\nThen find how many zombies there were two days ago: 240 zombies / 2 = <<240/2=120>>120 zombies\nThen find the number of zombies there were three days ago: 120 zombies / 2 = <<120/2=60>>60 zombies\nThen find the number of zombies there were four days ago: 60 zombies / 2 = <<60/2=30>>30 zombies, which is less than 50, so there were less than 50 zombies 4 days ago.\n#### 4",
+        "difficulty": "short",
+        "id": "gsm8k:train:5418",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "There are 480 zombies in the shopping mall. If the number of zombies doubled every day, how many days ago were there less than 50 zombies in the mall?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "There are 480 zombies in the shopping mall. If the number of zombies doubled every day, how many days ago were there less than 50 zombies in the mall?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "We are given the following information:\n\n- The puppy needs **2 ounces of special dog food per day** for the first **60 days**.\n- After that, it needs **4 ounces of special dog food per day** until it is **1 year old** (365 days).\n- The special dog food is sold in **5-pound bags**, and **1 pound = 16 ounces**.\n- We need to find how many **5-pound bags** are needed to feed the puppy **until it is 1 year old**.\n\n---\n\n### Step 1: Calculate the total amount of food needed for the first 60 days\n\n$$\n\\text{Food per day} = 2 \\text{ ounces}\n$$\n$$\n\\text{Total food for 60 days} = 2 \\times 60 = 120 \\text{ ounces}\n$$\n\n---\n\n### Step 2: Calculate the total amount of food needed for the next 305 days\n\n$$\n\\text{Food per day} = 4 \\text{ ounces}\n$$\n$$\n\\text{Total food for 305 days} = 4 \\times 305 = 1220 \\text{ ounces}\n$$\n\n---\n\n### Step 3: Add the total food needed for both periods\n\n$$\n\\text{Total food needed} = 120 + 1220 = 1340 \\text{ ounces}\n$$\n\n---\n\n### Step 4: Convert ounces to pounds\n\n$$\n1 \\text{ pound} = 16 \\text{ ounces}\n$$\n$$\n\\text{Total food in pounds} = \\frac{1340}{16} = 83.75 \\text{ pounds}\n$$\n\n---\n\n### Step 5: Determine how many 5-pound bags are needed\n\n$$\n\\text{Number of bags} = \\lceil \\frac{83.75}{5} \\rceil = \\lceil 16.75 \\rceil = 17\n$$\n\n---\n\n#### 17",
+      "example": {
+        "answer": "The puppy will consume 60*2 = <<60*2=120>>120 ounces of the special dog food in the first 60 days.\nThis leaves 365 - 60 = 305 days where the puppy will consume 4 ounces of food per day, or 305*4 = 1220 ounces of the special food.\nThus, the puppy requires a total of 120 + 1220 = <<120+1220=1340>>1340 ounces of food before it is 1 year old.\nEach 5-pound bag contains 5*16 = <<5*16=80>>80 ounces of special dog food.\nTherefore, the puppy will need to eat 1340/80 = 16.75 bags of the special dog food, meaning the family will need to buy 17 bags.\n#### 17",
+        "difficulty": "long",
+        "id": "gsm8k:train:4206",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "A family just bought a newborn puppy that must eat a special type of dog food until it is 1 year old.  The puppy needs to eat 2 ounces of this special dog food per day during the first 60 days of its life.  After that, it needs to eat 4 ounces per day of the special food until it is old enough to eat regular dog food.  If the special dog food is only sold in 5-pound bags, and there are 16 ounces in a pound, how many bags will the family need to buy to feed the puppy until it is old enough to eat regular dog food?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "A family just bought a newborn puppy that must eat a special type of dog food until it is 1 year old.  The puppy needs to eat 2 ounces of this special dog food per day during the first 60 days of its life.  After that, it needs to eat 4 ounces per day of the special food until it is old enough to eat regular dog food.  If the special dog food is only sold in 5-pound bags, and there are 16 ounces in a pound, how many bags will the family need to buy to feed the puppy until it is old enough to eat regular dog food?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 7,
+      "completion": "Marnie starts by eating 5 chips, then 5 more. That\u2019s:\n\n$$\n5 + 5 = 10 \\text{ chips}\n$$\n\nThis leaves:\n\n$$\n100 - 10 = 90 \\text{ chips}\n$$\n\nStarting on the **second day**, she eats 10 chips each day. We need to find how many full days it takes her to eat the remaining 90 chips at a rate of 10 per day:\n\n$$\n\\frac{90}{10} = 9 \\text{ days}\n$$\n\nSince she started eating on the **first day**, and the 9 days are **starting on the second day**, the total number of days is:\n\n$$\n1 + 9 = 10 \\text{ days}\n$$\n\n#### 10",
+      "example": {
+        "answer": "Marnie has already eaten 5 of the chips + 5 more = <<5+5=10>>10 chips Marnie ate.\nThe bag has 100 chips in it and Marnie has only eaten 10, 100 - 10 = <<100-10=90>>90 chips left.\nIf Marnie eats 10 chips a day starting from the second day she has them, it will take her 90 chips in the bag / 10 chips Marine eats a day = <<90/10=9>>9 days to eat the whole bag.\nHowever, Marnie also ate chips on the first day she bought them, so 9 + 1 = <<9+1=10>>10 days to eat the whole bag.\n#### 10",
+        "difficulty": "long",
+        "id": "gsm8k:train:1951",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Marnie opens a bag of chips and eats 5 of them to see if she likes them. She does, so she eats 5 more. The bag has 100 chips in it and starting on the second day she has them, Marnie eats 10 each day. How many days does it take for Marnie to eat the whole bag of chips?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Marnie opens a bag of chips and eats 5 of them to see if she likes them. She does, so she eats 5 more. The bag has 100 chips in it and starting on the second day she has them, Marnie eats 10 each day. How many days does it take for Marnie to eat the whole bag of chips?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "Let's solve the problem step by step, carefully tracking the number of coins Joanne has at each hour.\n\n---\n\n**First hour**:  \nJoanne collects **15 coins**.  \n- Total coins: **15**\n\n**Second hour**:  \nShe collects **35 coins**.  \n- Total coins: **15 + 35 = 50**\n\n**Third hour**:  \nShe collects another **35 coins** (since the problem says \"for the next two hours, she collected 35 coins from the fountain\").  \n- Total coins: **50 + 35 = 85**\n\n**Fourth hour**:  \nShe collects **50 coins**, but then gives **15 coins** to her coworker.  \n- Coins collected: **50**  \n- Coins given away: **15**  \n- Net change: **50 - 15 = 35**\n\nNow add this to the total from the first three hours:  \n- Total after three hours: **85**  \n- Add the net coins from the fourth hour: **85 + 35 = 120**\n\n---\n\n### Final Answer:  \n#### 120",
+      "example": {
+        "answer": "15 coins collected in hour one\n35 coins collected in hour two\n35 coins collected in hour three\n50 coins collected in hour four\nBefore giving her coworker some coins there were 15+35+35+50=<<15+35+35+50=135>>135 coins\nThe number of coins after given 15 to her coworker is 135-15=<<135-15=120>>120\n#### 120",
+        "difficulty": "long",
+        "id": "gsm8k:train:59",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Every hour Joanne has to collect the coins out of the fountain inside the mall. During the first hour, she collected 15 coins. For the next two hours, she collected 35 coins from the fountain. In the fourth hour, she collected 50 coins from the fountain but she gave 15 of them to her coworker so she could buy a soda. How many coins did she have after the fourth hour?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Every hour Joanne has to collect the coins out of the fountain inside the mall. During the first hour, she collected 15 coins. For the next two hours, she collected 35 coins from the fountain. In the fourth hour, she collected 50 coins from the fountain but she gave 15 of them to her coworker so she could buy a soda. How many coins did she have after the fourth hour?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "### Step 1: Calculate Bill's monthly income\n\n- **Hourly wage**: $25/hour  \n- **Weekly hours**: 30 hours  \n- **Weekly earnings**:  \n  $ 25 \\times 30 = 750 $ dollars/week  \n\n- **Monthly earnings**:  \n  $ 750 \\times 4 = 3000 $ dollars/month  \n\nSo, Bill earns **$3,000 per month**.\n\n---\n\n### Step 2: Determine the government subsidy percentage\n\nBill earns **$3,000 per month**, which is **$36,000 per year**.\n\nSince $36,000 is **between $10,001 and $40,000**, the government will pay **50%** of the monthly cost.\n\n---\n\n### Step 3: Calculate the monthly cost Bill pays\n\n- **Monthly cost of the plan**: $500  \n- **Government pays 50%**:  \n  $ 500 \\times 0.50 = 250 $ dollars/month  \n\nSo, Bill pays **$250 per month**.\n\n---\n\n### Step 4: Calculate the annual cost\n\n- **Monthly cost**: $250  \n- **Annual cost**:  \n  $ 250 \\times 12 = 3000 $ dollars/year  \n\n---\n\n### Final Answer:\n\nBill will spend **$3,000** for health insurance in a year.\n\n#### 3000",
+      "example": {
+        "answer": "First find how much money Bill makes every week by multiplying his hourly rate by the number of hours he works each week: $25/hour * 30 hours/week = $<<25*30=750>>750/week\nThen multiply that number by the number of weeks per month to find his monthly earnings: $750/week * 4 weeks/month = $<<750*4=3000>>3,000/month\nThen multiply his monthly earnings by the number of months in a year to find his annual income: $3,000/month * 12 months/year = $<<3000*12=36000>>36,000/year.\nThis income means Bill gets a 50% monthly healthcare subsidy from the government. Multiply the cost of the premium by 50% to find the monthly cost Bill pays: $500/month * .5 = $<<500*.5=250>>250/month\nFinally, multiply Bill's monthly cost by the number of months in a year to find his annual cost: $250/month * 12 months/year = $<<250*12=3000>>3,000/year\n#### 3000",
+        "difficulty": "long",
+        "id": "gsm8k:train:1279",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Bill is buying healthcare on an exchange. The normal monthly price of the plan he wants is $500. The government will pay for part of this cost depending on Bill's income: 90% if he makes less than $10,000, 50% if he makes between $10,001 and $40,000, and 20% if he makes more than $50,000. Bill earns $25/hour and works 30 hours per week, four weeks per month. How much will Bill spend for health insurance in a year?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Bill is buying healthcare on an exchange. The normal monthly price of the plan he wants is $500. The government will pay for part of this cost depending on Bill's income: 90% if he makes less than $10,000, 50% if he makes between $10,001 and $40,000, and 20% if he makes more than $50,000. Bill earns $25/hour and works 30 hours per week, four weeks per month. How much will Bill spend for health insurance in a year?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "We are given a sequence of events involving the distribution of suckers. We will work **backwards** from the end to determine how many suckers **Jen ate**.\n\n---\n\n### Step 1: **Taylor gave the last 5 to Callie**\n\n- Taylor ate 1 sucker.\n- Taylor gave the **last 5** to Callie.\n- So, **Taylor had 1 + 5 = 6** suckers before eating 1 and giving 5 to Callie.\n\n---\n\n### Step 2: **Molly gave the rest to Harmony**\n\n- Molly ate 2 suckers.\n- Molly gave the **rest** to Harmony.\n- So, **Molly had 2 + (what Harmony got)** suckers.\n\nLet\u2019s call the number of suckers **Molly had** = M.\n\nThen:\n- Molly gave M - 2 to Harmony.\n- Harmony kept 3, so she gave (M - 2 - 3) = M - 5 to Taylor.\n\nFrom Step 1, we know Taylor had 6 suckers. So:\n\n$$\nM - 5 = 6 \\Rightarrow M = 11\n$$\n\nSo **Molly had 11 suckers**.\n\n---\n\n### Step 3: **Jen gave half of her suckers to Bailey**\n\n- Jen gave half of her suckers to Bailey.\n- That means **Jen had twice as many as Bailey**.\n\nBut we **do** know that **Molly had 11 suckers**, which came from **Jen's remaining half**.\n\nSo, let\u2019s define:\n\n- Let **Jen have J** suckers.\n- Jen gave half to Bailey: $ \\frac{J}{2} $ to Bailey.\n- Jen ate the other half: $ \\frac{J}{2} $.\n\nSo, **Jen ate $ \\frac{J}{2} $**.\n\nBut we also know that **Molly had 11 suckers**, which came from **Jen's remaining half**.\n\nSo:\n\n$$\n\\frac{J}{2} = 11 \\Rightarrow J = 22\n$$\n\nSo **Jen had 22 suckers**, and **Jen ate 11**.\n\n---\n\n### Final Answer:\n\n#### 11",
+      "example": {
+        "answer": "Taylor received 5 + 1 = <<5+1=6>>6 suckers.\nHarmony was given 3 + 6 = <<3+6=9>>9 suckers.\nMolly received 9 + 2 = <<9+2=11>>11 suckers from Jen.\nJen originally had 11 * 2 = <<11*2=22>>22 suckers.\nJen ate 22 \u2013 11 = <<22-11=11>>11 suckers.\n#### 11",
+        "difficulty": "short",
+        "id": "gsm8k:train:5019",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Sienna gave Bailey half of her suckers. Jen ate half and gave the rest to Molly. Molly ate 2 and gave the rest to Harmony. Harmony kept 3 and passed the remainder to Taylor. Taylor ate one and gave the last 5 to Callie. How many suckers did Jen eat?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Sienna gave Bailey half of her suckers. Jen ate half and gave the rest to Molly. Molly ate 2 and gave the rest to Harmony. Harmony kept 3 and passed the remainder to Taylor. Taylor ate one and gave the last 5 to Callie. How many suckers did Jen eat?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "We are given the following:\n\n- Sasha added **48 cards** into a box.\n- Karen then took out **1/6 of the cards Sasha added**.\n- After that, there are **83 cards** in the box.\n- We are to find the **original number of cards in the box**.\n\n---\n\n### Step 1: Determine how many cards Karen took out\n\nKaren took out **1/6 of the 48 cards** that Sasha added:\n\n$$\n\\frac{1}{6} \\times 48 = 8 \\text{ cards}\n$$\n\n---\n\n### Step 2: Calculate how many cards were in the box **before** Karen took any out\n\nAfter Karen took out 8 cards, there were **83 cards** left. So before she took any out, there were:\n\n$$\n83 + 8 = 91 \\text{ cards}\n$$\n\n---\n\n### Step 3: Add the cards Sasha added to the original number\n\nThe original number of cards in the box **before** Sasha added any was **unknown**, but after she added 48 cards, the total became **91**. So:\n\n$$\n\\text{Original cards} + 48 = 91\n$$\n\n$$\n\\text{Original cards} = 91 - 48 = 43\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{43}\n$$\n\n#### 43",
+      "example": {
+        "answer": "Karen took out 48/6 = <<48/6=8>>8 cards from the box.\nOriginally, the box had 83-40 = <<83-40=43>>43 cards.\n#### 43",
+        "difficulty": "short",
+        "id": "gsm8k:train:5498",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Sasha added 48 cards into a box. Her sister, Karen, then took out 1/6 of the cards Sasha added. If there are now 83 cards in the box, how many cards were originally in the box?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Sasha added 48 cards into a box. Her sister, Karen, then took out 1/6 of the cards Sasha added. If there are now 83 cards in the box, how many cards were originally in the box?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 4,
+      "completion": "Mathilda pays an initial installment of $125, and this represents **25%** of the total amount she owes (since she still has 75% left to pay).\n\n---\n\n### Step 1: Let the original amount be $ x $.\n\nWe are told that:\n$$\n25\\% \\text{ of } x = 125\n$$\n\nThis can be written as:\n$$\n0.25x = 125\n$$\n\n---\n\n### Step 2: Solve for $ x $.\n\n$$\nx = \\frac{125}{0.25}\n$$\n\n$$\nx = 500\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{500}\n$$",
+      "example": {
+        "answer": "Percentage means per 100, so if she still owes 75%, she must have paid 100% - 75% = 25% of the original amount.\n25% of the original amount = (25/100)*original amount = $125\nMultiplying both sides by (100/25) gives: original amount = (100/25)*$125 = $<<(100/25)*125=500>>500\n#### 500",
+        "difficulty": "short",
+        "id": "gsm8k:train:7459",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Mathilda is determined to pay back the money she owes a friend so she decides to pay an initial installment of $125. If she still has 75% left to pay, how much did she owe originally?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Mathilda is determined to pay back the money she owes a friend so she decides to pay an initial installment of $125. If she still has 75% left to pay, how much did she owe originally?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 5,
+      "completion": "Let's break down the total cost step by step:\n\n1. **Permit cost**:  \n   $250\n\n2. **Contractor cost**:  \n   - The contractor works for 3 days at 5 hours per day:  \n     $3 \\times 5 = 15$ hours  \n   - At $150 per hour:  \n     $15 \\times 150 = 2250$\n\n3. **Inspector cost**:  \n   - The inspector is paid 80% less than the contractor's rate.  \n     - First, find 80% of $150:  \n       $0.8 \\times 150 = 120$  \n     - Then subtract that from $150:  \n       $150 - 120 = 30$  \n   - So the inspector's rate is $30 per hour.  \n   - However, we are not told how many hours the inspector works. The problem says \"pays an inspector 80% less to make sure it is OK,\" which implies the inspector is paid a **one-time fee**, not an hourly rate.  \n   - Therefore, we need to interpret this as the inspector's total cost is **80% less than the contractor's total cost**.  \n     - The contractor's total cost is $2250.  \n     - 80% of $2250 is:  \n       $0.8 \\times 2250 = 1800$  \n     - So the inspector's cost is:  \n       $2250 - 1800 = 450$\n\nNow, add all the costs together:\n\n- Permit: $250  \n- Contractor: $2250  \n- Inspector: $450  \n\n$$\n250 + 2250 + 450 = 2950\n$$\n\n#### 2950",
+      "example": {
+        "answer": "The contractor works for 3*5=<<3*5=15>>15 hours\nThat means he charged 150*15=$<<150*15=2250>>2250\nThe inspector charged 2250*.8=$1800 less\nSo the inspector charged 2250-1800=$<<2250-1800=450>>450\nSo the total amount charged was 250+450+2250=$<<250+450+2250=2950>>2950\n#### 2950",
+        "difficulty": "short",
+        "id": "gsm8k:train:1186",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "John decides to install a ramp in his house.  He needs to get permits which cost $250.  After that, he hires a contractor which costs $150 an hour and the guy works for 3 days at 5 hours per day.  He also pays an inspector 80% less to make sure it is OK.  How much was the total cost?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "John decides to install a ramp in his house.  He needs to get permits which cost $250.  After that, he hires a contractor which costs $150 an hour and the guy works for 3 days at 5 hours per day.  He also pays an inspector 80% less to make sure it is OK.  How much was the total cost?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 4,
+      "completion": "Let's solve the problem step by step carefully.\n\n---\n\n### Step 1: Understand the groups\n\n- **Total ducklings**: 8\n- **First 3 ducklings**: Each finds **5 snails**\n- **Next 3 ducklings**: Each finds **9 snails**\n- **Remaining ducklings**: 8 - 3 - 3 = **2 ducklings**\n  - Each of these 2 ducklings finds **half the number of snails that the mother duck finds**\n\nLet\u2019s define:\n- Let **M** = number of snails the **mother duck** finds\n- Then, each of the **remaining 2 ducklings** finds **M/2** snails\n\n---\n\n### Step 2: Express total snails found by each group\n\n- **First 3 ducklings**:  \n  $ 3 \\times 5 = 15 $ snails\n\n- **Next 3 ducklings**:  \n  $ 3 \\times 9 = 27 $ snails\n\n- **Remaining 2 ducklings**:  \n  $ 2 \\times \\frac{M}{2} = M $ snails\n\n- **Mother duck**:  \n  $ M $ snails\n\n---\n\n### Step 3: Total snails found by all\n\n$$\n\\text{Total snails} = 15 + 27 + M + M = 42 + 2M\n$$\n\n---\n\n### Step 4: Use the given condition\n\n> \"Mother duck finds **three times the total number of snails** as the first 2 groups of ducklings\"\n\nSo, the **mother duck** finds **3 times** the snails found by the **first 2 groups** (i.e., the first 3 and next 3 ducklings).\n\n- Snails found by first 2 groups:  \n  $ 15 + 27 = 42 $\n\n- So, mother duck finds:  \n  $ 3 \\times 42 = 126 $ snails\n\nSo, **M = 126**\n\n---\n\n### Step 5: Plug M into total snails\n\n$$\n\\text{Total snails} = 42 + 2M = 42 + 2(126) = 42 + 252 = 294\n$$\n\n---\n\n### Final Answer:\n\n#### 294",
+      "example": {
+        "answer": "The first 3 ducklings find 3 x 5 = <<3*5=15>>15 snails\nThe next 3 ducklings find 3 x 9 = <<3*9=27>>27 snails\nThey find a total of 15 + 27 = <<15+27=42>>42 snails\nMother duck finds 42 x 3 = <<42*3=126>>126 snails\nThe last group has 8 - 3 - 3 = <<8-3-3=2>>2 ducklings\nThey find 126/2 = <<126/2=63>>63 snails each\nThe family of ducks found a total of 42 +126 + 63 + 63 = <<42+126+63+63=294>>294 snails\n#### 294",
+        "difficulty": "long",
+        "id": "gsm8k:train:1412",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "A mother duck as 8 ducklings. The first 3 ducklings find 5 snails each. Another 3 ducklings find 9 snails each, and the remaining ducklings each find half the number of snails that mother duck finds. If mother duck finds tree times the total number of snails as the first 2 groups of ducklings, how many snails does the family of ducks have collectively?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "A mother duck as 8 ducklings. The first 3 ducklings find 5 snails each. Another 3 ducklings find 9 snails each, and the remaining ducklings each find half the number of snails that mother duck finds. If mother duck finds tree times the total number of snails as the first 2 groups of ducklings, how many snails does the family of ducks have collectively?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "We are given:\n\n- The **construction cost** of a special house is **$100,000 more** than the construction cost of a regular house.\n- The **selling price** of a regular house is **$320,000**.\n- The **special house** sells for **1.5 times** the price of a regular house.\n\nWe are asked to find:  \n**How much more profit is made by spending the extra $100,000 to build the special house?**\n\n---\n\n### Step 1: Find the selling price of the special house\n\n$$\n\\text{Selling price of special house} = 1.5 \\times 320,000 = 480,000\n$$\n\n---\n\n### Step 2: Let the construction cost of a regular house be $ x $\n\nThen the construction cost of the special house is:\n\n$$\nx + 100,000\n$$\n\n---\n\n### Step 3: Calculate the profit for each type of house\n\n- **Profit for a regular house** = Selling price - Construction cost  \n  $$\n  \\text{Profit}_{\\text{regular}} = 320,000 - x\n  $$\n\n- **Profit for the special house** = Selling price - Construction cost  \n  $$\n  \\text{Profit}_{\\text{special}} = 480,000 - (x + 100,000) = 380,000 - x\n  $$\n\n---\n\n### Step 4: Find the difference in profit\n\n$$\n\\text{Difference in profit} = \\text{Profit}_{\\text{special}} - \\text{Profit}_{\\text{regular}} = (380,000 - x) - (320,000 - x)\n$$\n\nSimplify:\n\n$$\n= 380,000 - x - 320,000 + x = 60,000\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{60000}\n$$\n\n#### 60000",
+      "example": {
+        "answer": "The house cost 320,000*1.5=$<<320000*1.5=480000>>480,000\nSo it is worth 480,000-320,000=$<<480000-320000=160000>>160,000 more than other houses\nSo the profit is 160,000-100,000=$<<160000-100000=60000>>60,000 more\n#### 60,000",
+        "difficulty": "short",
+        "id": "gsm8k:train:4626",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "The cost of building a certain house in an area is 100,000 more than the construction cost of each of the houses in the area.  But it sells for 1.5 times as much as the other houses, which sell at $320,000 each. How much more profit is made by spending the extra money to build?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "The cost of building a certain house in an area is 100,000 more than the construction cost of each of the houses in the area.  But it sells for 1.5 times as much as the other houses, which sell at $320,000 each. How much more profit is made by spending the extra money to build?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "Herman feeds the birds **1/2 cup in the morning** and **1/2 cup in the afternoon** each day.\n\nSo, each day he feeds the birds:\n$$\n\\frac{1}{2} + \\frac{1}{2} = 1 \\text{ cup}\n$$\n\nHe does this for **3 months**: December, January, and February.\n\nTo find the total number of days, we need to consider the actual number of days in each month:\n\n- **December** has **31 days**\n- **January** has **31 days**\n- **February** has **28 days** (assuming it's not a leap year)\n\nSo, the total number of days is:\n$$\n31 + 31 + 28 = 90 \\text{ days}\n$$\n\nNow, multiply the daily amount by the number of days:\n$$\n90 \\times 1 = 90 \\text{ cups}\n$$\n\n#### 90",
+      "example": {
+        "answer": "December has 31 days, January has 31 days and February has 28 days for a total of 31+31+28 = <<31+31+28=90>>90 days\nHe feeds them 1/2 cup in the morning and 1/2 cup in the afternoon for a total of 1/2+1/2 = <<1/2+1/2=1>>1 cup per day\nIf he feeds them 1 cup per day for 90 days then he will need 1*90 = <<1*90=90>>90 cups of birdseed\n#### 90",
+        "difficulty": "short",
+        "id": "gsm8k:train:90",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Herman likes to feed the birds in December, January and February.  He feeds them 1/2 cup in the morning and 1/2 cup in the afternoon.  How many cups of food will he need for all three months?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Herman likes to feed the birds in December, January and February.  He feeds them 1/2 cup in the morning and 1/2 cup in the afternoon.  How many cups of food will he need for all three months?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "We are given the following:\n\n- Charles started with **20 papers**.\n- He has **2 papers left**.\n- Today, he drew **6 pictures**.\n- Yesterday, he drew **6 pictures before going to work**.\n- He also drew **some pictures when he came back from work**.\n\nWe are to find how many pictures he drew **when he came back from work**.\n\n---\n\n### Step 1: Find out how many pictures he has drawn in total.\n\nHe started with 20 papers and has 2 left, so he has used:\n\n$$\n20 - 2 = 18 \\text{ papers}\n$$\n\nEach paper is used for one picture, so he has drawn **18 pictures** in total.\n\n---\n\n### Step 2: Subtract the pictures drawn before going to work.\n\nHe drew 6 pictures **before going to work**, and **6 pictures today**.\n\nSo, the number of pictures he drew **when he came back from work** is:\n\n$$\n18 - (6 + 6) = 18 - 12 = 6\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{6}\n$$\n\n#### 6",
+      "example": {
+        "answer": "Charles drew 6 + 6 = <<6+6=12>>12 pictures.\nHe has 20 - 12 = <<20-12=8>>8 papers left.\nSo Charles drew when he came back from work 8 - 2 = <<8-2=6>>6 pictures.\n#### 6",
+        "difficulty": "short",
+        "id": "gsm8k:train:6530",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Charles bought 20 papers to draw. Today Charles drew 6 pictures. Yesterday he drew 6 pictures before going to work and some pictures when he came back. How many pictures did Charles draw when he came back from work knowing that he has 2 papers left?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Charles bought 20 papers to draw. Today Charles drew 6 pictures. Yesterday he drew 6 pictures before going to work and some pictures when he came back. How many pictures did Charles draw when he came back from work knowing that he has 2 papers left?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "We are given the following:\n\n- Total number of dishes: **36**\n- Mango salsa is on **3** dishes.\n- Fresh mangoes are in **1/6** of the dishes.\n- Mango jelly is in **1** dish.\n- Oliver **despises mangoes** and **won't eat them**, but he can **pick out mangoes from 2 of the dishes with fresh mango** that he would be willing to try.\n\n---\n\n### Step 1: Find the number of dishes with fresh mangoes\n\nFresh mangoes are in **1/6** of the 36 dishes:\n\n$$\n\\frac{1}{6} \\times 36 = 6 \\text{ dishes}\n$$\n\nSo, **6 dishes** have fresh mangoes.\n\n---\n\n### Step 2: Count the total number of dishes with mangoes\n\nWe are told:\n\n- **3 dishes** have **mango salsa**\n- **6 dishes** have **fresh mangoes**\n- **1 dish** has **mango jelly**\n\nWe are told that **no dish has more than one type of mango**, so we assume these are **distinct** dishes.\n\nSo, total number of dishes with **mangoes** is:\n\n$$\n3 + 6 + 1 = 10 \\text{ dishes}\n$$\n\n---\n\n### Step 3: Subtract the number of dishes with mangoes from the total\n\n$$\n36 - 10 = 26 \\text{ dishes without mangoes}\n$$\n\n---\n\n### Step 4: Account for the 2 dishes with fresh mango that Oliver can pick out\n\nOliver **won't eat** any dish with mangoes, but he can **pick out** **2 of the 6 dishes with fresh mangoes** that he would be willing to try.\n\nSo, he can **try 2 of the 6 fresh mango dishes**.\n\nTherefore, the number of dishes **Oliver can try** is:\n\n$$\n26 + 2 = 28\n$$\n\n---\n\n### Final Answer:\n\n#### 28",
+      "example": {
+        "answer": "There are fresh mangos in 36 / 6 = <<36/6=6>>6 dishes.\nThus, there are 3 + 6 + 1 = <<3+6+1=10>>10 dishes with mango on the buffet.\nOliver can pick the mango out of 2 of the dishes, so there are 10 - 2 = <<10-2=8>>8 dishes he won't eat.\nThus, there are 36 - 8 = <<36-8=28>>28 dishes left for Oliver on the buffet.\n#### 28",
+        "difficulty": "long",
+        "id": "gsm8k:train:5361",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "A restaurant buffet has 36 different dishes available to try. The restaurant features mango salsa on three of its dishes, fresh mangoes in a sixth of its dishes, and mango jelly in one dish. Oliver despises mangoes and won't eat them, but can pick them out of two of the dishes with fresh mango that he would be willing to try. How many dishes are left for Oliver on the buffet?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "A restaurant buffet has 36 different dishes available to try. The restaurant features mango salsa on three of its dishes, fresh mangoes in a sixth of its dishes, and mango jelly in one dish. Oliver despises mangoes and won't eat them, but can pick them out of two of the dishes with fresh mango that he would be willing to try. How many dishes are left for Oliver on the buffet?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 2,
+      "completion": "We are told that for every 1 year a human ages, a dog ages 7 years.\n\nMax is 3 years old, and his dog is also 3 years old in **human years**.\n\nWe are asked: **How much older, in dog years, will his 3-year-old dog be?**\n\nTo find the dog's age in **dog years**, we apply the conversion rate:\n\n$$\n\\text{Dog's age in dog years} = 3 \\text{ human years} \\times 7 = 21 \\text{ dog years}\n$$\n\nSo, the dog is **21 years old in dog years**.\n\nNow, we compare the dog's age in dog years to Max's age in **human years** (which is 3). However, the question is asking how much **older the dog is in dog years**.\n\nSince the dog is **21 years old in dog years**, and Max is **3 years old in human years**, we are comparing the dog's age in dog years to Max's age in **human years**.\n\nBut the question is asking: **How much older, in dog years, will his 3-year-old dog be?**\n\nThis is a bit ambiguous, but the key is to interpret it as: **How much older is the dog in dog years compared to Max in human years?**\n\nSo, we are comparing:\n\n- Dog's age in dog years: **21**\n- Max's age in human years: **3**\n\nThe difference is:\n\n$$\n21 - 3 = 18\n$$\n\nSo, the dog is **18 years older in dog years** than Max is in human years.\n\n#### 18",
+      "example": {
+        "answer": "The 3-year-old dog ages 7 years to one human year so he will technically be 3*7 = <<3*7=21>>21 years old in dog years\nMax's dog will be 21 when Max turns 3 so the age difference is 21-3 = <<21-3=18>>18\n#### 18",
+        "difficulty": "short",
+        "id": "gsm8k:train:2125",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "For every 1 year a human ages, a dog ages 7 years.  When Max is 3, how much older, in dog years, will his 3-year-old dog be?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "For every 1 year a human ages, a dog ages 7 years.  When Max is 3, how much older, in dog years, will his 3-year-old dog be?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "Let's go through the problem again carefully and solve it step by step.\n\n---\n\n### Step 1: Calculate the cost for the first 3 days in the hostel\n\nJimmy stays in a hostel for 3 days, and the cost is **$15 per night**.\n\n$$\n\\text{Cost for 3 days} = 3 \\times 15 = 45 \\text{ dollars}\n$$\n\n---\n\n### Step 2: Calculate the cost for the next 2 days in the cabin\n\nJimmy stays in a cabin for 2 days, and the **total cost per night is $45**, which is shared among **3 people** (Jimmy and 2 friends). \n\nSo, the **cost per person per night** is:\n\n$$\n\\frac{45}{3} = 15 \\text{ dollars per person per night}\n$$\n\nJimmy stays for 2 nights, so:\n\n$$\n\\text{Cost for Jimmy for 2 days} = 2 \\times 15 = 30 \\text{ dollars}\n$$\n\n---\n\n### Step 3: Add the two amounts to find the total cost\n\n$$\n\\text{Total cost} = 45 + 30 = 75 \\text{ dollars}\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{75}\n$$\n\n#### 75",
+      "example": {
+        "answer": "For the first 3 days, he pays 3 * $15 = $<<3*15=45>>45\nThe next 2 days, he and his friends pay $45 * 2 =$<<45*2=90>>90\nJimmy and his 2 friends pay $90 / 3 = $<<90/3=30>>30 each.\nIn total, Jimmy spent $45 + $30 = $<<45+30=75>>75\n#### 75",
+        "difficulty": "long",
+        "id": "gsm8k:train:1834",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "During vacation, Jimmy visits different beaches on an island, so he changes his place of lodging from time to time. The first 3 days he stays in a hostel, where he is charged $15 per night. The fourth and fifth days he stays in a cabin where he shares expenses with 2 of his friends, and they are charged $45 total per night. How much did Jimmy spend on lodging?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "During vacation, Jimmy visits different beaches on an island, so he changes his place of lodging from time to time. The first 3 days he stays in a hostel, where he is charged $15 per night. The fourth and fifth days he stays in a cabin where he shares expenses with 2 of his friends, and they are charged $45 total per night. How much did Jimmy spend on lodging?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "Let's solve the problem step by step.\n\n---\n\n### **Step 1: Calculate the total cost of the meal**\n\n- **Toby's order:**\n  - Cheeseburger: $3.65\n  - Milkshake: $2.00\n  - Fries: $4.00 (shared with friend)\n\n- **Friend's order:**\n  - Cheeseburger: $3.65\n  - Coke: $1.00\n  - Fries: $4.00 (shared with Toby)\n  - Cookies: 3 \u00d7 $0.50 = $1.50\n\n- **Total cost before tax:**\n  - Toby: $3.65 + $2.00 + $2.00 = **$7.65**\n  - Friend: $3.65 + $1.00 + $2.00 + $1.50 = **$8.15**\n  - Combined: $7.65 + $8.15 = **$15.80**\n\n- **Add tax:**\n  - $15.80 + $0.20 = **$16.00**\n\n---\n\n### **Step 2: Split the total bill equally**\n\n- Total bill: $16.00\n- Each person pays: $16.00 \u00f7 2 = **$8.00**\n\n---\n\n### **Step 3: Calculate Toby's change**\n\n- Toby arrived with $15.00\n- He pays $8.00\n- Change = $15.00 - $8.00 = **$7.00**\n\n---\n\n### \u2705 Final Answer\n\n#### 7.00",
+      "example": {
+        "answer": "The cookies cost 3 x .5 = <<3*.5=1.5>>1.5\nThe hamburgers cost $7.3 because 2 x 3.65 = <<2*3.65=7.3>>7.3\nThe total cost is $16 because 7.3 + 2 + 1 + 4 + 1.5 + .2 = <<7.3+2+1+4+1.5+.2=16>>16\nThe cost is $8 per person because 16 / 2 = <<16/2=8>>8\nToby has $7 in change because 15 - 8 = <<15-8=7>>7\n#### 7",
+        "difficulty": "long",
+        "id": "gsm8k:train:4633",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Toby is dining out with his friend. They each order a cheeseburger for $3.65. He gets a milkshake for $2 and his friend gets a coke for $1. They split a large fries that cost $4. His friend also gets three cookies that cost $.5 each. The tax is $.2. They agree to split the bill. If Toby arrived with $15, how much change is he bringing home?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Toby is dining out with his friend. They each order a cheeseburger for $3.65. He gets a milkshake for $2 and his friend gets a coke for $1. They split a large fries that cost $4. His friend also gets three cookies that cost $.5 each. The tax is $.2. They agree to split the bill. If Toby arrived with $15, how much change is he bringing home?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 6,
+      "completion": "Let's solve the problem step by step.\n\n---\n\n### Step 1: Ben's daily savings\n\nBen starts each day with **$50** and spends **$15**. Therefore, he saves:\n\n$$\n50 - 15 = 35 \\text{ dollars per day}\n$$\n\n---\n\n### Step 2: Let the number of days be $ x $\n\nAfter $ x $ days, Ben has saved:\n\n$$\n35x \\text{ dollars}\n$$\n\n---\n\n### Step 3: His mom doubles his savings\n\nSo, after his mom doubles his savings, he has:\n\n$$\n2 \\times 35x = 70x \\text{ dollars}\n$$\n\n---\n\n### Step 4: His dad gives him an additional $10\n\nNow he has:\n\n$$\n70x + 10 \\text{ dollars}\n$$\n\n---\n\n### Step 5: He now has $500\n\nSo:\n\n$$\n70x + 10 = 500\n$$\n\n---\n\n### Step 6: Solve for $ x $\n\n$$\n70x + 10 = 500 \\\\\n70x = 500 - 10 = 490 \\\\\nx = \\frac{490}{70} = 7\n$$\n\n---\n\n### \u2705 Final Answer:\n\n$$\n\\boxed{7}\n$$\n\n#### 7",
+      "example": {
+        "answer": "Let the number of days be x\nHe saves $50-$15=$<<50-15=35>>35 each day\nAfter x days he had saved $35*x=$35x\nHis mom doubled his savings to give $35x*2=$70x\nHis dad added $10 to give $70x+$10=$500\nSubtracting 10 from both sides of the equation formed gives $70x=490\nDividing both sides by $70 give x=7 days\n#### 7",
+        "difficulty": "short",
+        "id": "gsm8k:train:1116",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Ben starts each day with $50, spends $15 every day and saves the rest. After a few days, his mom doubled his total savings and his dad gave him an additional $10. If he now has $500, How many days have elapsed?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Ben starts each day with $50, spends $15 every day and saves the rest. After a few days, his mom doubled his total savings and his dad gave him an additional $10. If he now has $500, How many days have elapsed?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 3,
+      "completion": "Let's go through the problem step by step and solve it carefully.\n\n---\n\n### Step 1: Define the unknown  \nLet the original number of slices in the loaf be **$ x $**.\n\n---\n\n### Step 2: Andy ate 3 slices at two different times  \nSo, Andy ate:  \n$$\n3 + 3 = 6 \\text{ slices}\n$$\n\n---\n\n### Step 3: Slices remaining after Andy ate  \n$$\nx - 6\n$$\n\n---\n\n### Step 4: Emma uses 2 slices to make 1 piece of toast  \nShe made **10 pieces of toast**, so she used:  \n$$\n2 \\times 10 = 20 \\text{ slices}\n$$\n\n---\n\n### Step 5: After making toast, she had 1 slice left  \nSo, the total number of slices used for toast and the leftover is:  \n$$\n20 + 1 = 21 \\text{ slices}\n$$\n\n---\n\n### Step 6: Set up the equation  \nThe total number of slices used (for toast and leftover) equals the original number of slices minus the 6 slices Andy ate:  \n$$\nx - 6 = 21\n$$\n\nSolve for $ x $:  \n$$\nx = 21 + 6 = 27\n$$\n\n---\n\n### Final Answer:  \n$$\n\\boxed{27}\n$$\n\n#### 27",
+      "example": {
+        "answer": "Little Andy ate 3 slices 2 times giving a total of 3*2=<<3*2=6>>6 slices of bread\n1 piece of toast bread requires 2 slices of bread so 10 pieces need 10*2=<<10*2=20>>20 slices of bread\nThere is 1 slice of bread left so in total there were 6+20+1=<<6+20+1=27>>27 slices of bread in the loaf\n#### 27",
+        "difficulty": "long",
+        "id": "gsm8k:train:5068",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Emma bought a loaf of bread that had a certain number of slices. Her little cousin Andy ate 3 slices from the bread at two different points in time, and then Emma decided she would make toast with the remaining slices. If she uses 2 slices of bread to make 1 piece of toast bread, how many slices were in the original loaf if she was able to make 10 pieces of toast bread and had 1 slice of bread left?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Emma bought a loaf of bread that had a certain number of slices. Her little cousin Andy ate 3 slices from the bread at two different points in time, and then Emma decided she would make toast with the remaining slices. If she uses 2 slices of bread to make 1 piece of toast bread, how many slices were in the original loaf if she was able to make 10 pieces of toast bread and had 1 slice of bread left?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    },
+    {
+      "attempt": 1,
+      "completion": "### Step 1: Find the price of one CD by \"The Dark\"\n\nWe are told that the \"AVN\" CD is half the price of one CD by \"The Dark\".\n\nLet the price of one CD by \"The Dark\" be **D**.\n\nThen:\n$$\n\\text{Price of \"AVN\" CD} = \\frac{1}{2}D = 12\n$$\n\nSolve for **D**:\n$$\nD = 24\n$$\n\nSo, one CD by \"The Dark\" costs **$24**.\n\n---\n\n### Step 2: Calculate the total cost of the \"The Dark\" CDs\n\nAlan is buying **2 CDs** by \"The Dark\", each costing $24.\n\n$$\n2 \\times 24 = 48\n$$\n\nSo, the cost of the \"The Dark\" CDs is **$48**.\n\n---\n\n### Step 3: Calculate the cost of the \"AVN\" CD\n\nWe are told the \"AVN\" CD costs **$12**.\n\n---\n\n### Step 4: Calculate the cost of the 5 90s music CDs\n\nWe are told that the **5 90s music CDs** cost **40% of all the cost of all other CDs**.\n\nFirst, find the total cost of all **other CDs** (i.e., not the 90s music CDs):\n\n$$\n\\text{Cost of other CDs} = 48 + 12 = 60\n$$\n\nNow, the 5 90s music CDs cost 40% of this:\n\n$$\n0.4 \\times 60 = 24\n$$\n\nSo, the 5 90s music CDs cost **$24**.\n\n---\n\n### Step 5: Add up the total cost\n\n$$\n\\text{Total cost} = 48 + 12 + 24 = 84\n$$\n\n#### 84",
+      "example": {
+        "answer": "If one \"AVN\" is half the price of one \"The Dark\" CD, that means one CD of \"The Dark\" costs 12 * 2 = $<<12*2=24>>24.\nSo for two \"The Dark\" CDs, Alan needs to pay 24 * 2 = $<<24*2=48>>48.\nSo all CDs cost by now 12 + 48 = $<<12+48=60>>60.\nThe 90s music CDs cost 40/100 * 60 = $<<40/100*60=24>>24.\nThat means for all CDs Alan needs to pay 60 + 24 = $<<60+24=84>>84.\n#### 84",
+        "difficulty": "long",
+        "id": "gsm8k:train:6066",
+        "metadata": {
+          "benchmark": "gsm8k",
+          "source_prompt": "Alan likes to support music creators, so instead of downloading songs from the internet, he visits a record store once in a while. He decided now to buy 2 CDs by \"The Dark\", 1 CD by the creator \"AVN\", and 5 CDs that are mixes of songs from the 90s. The price of the \"AVN\" CD is $12 and it is half the price of one CD by \"The Dark\". The 5 CDs of 90s music cost is 40% of all the cost of all other CDs Alan is going to buy. How much will Alan have to pay for all the products?",
+          "source_repository": "openai/gsm8k",
+          "source_revision": "740312add88f781978c0658806c59bc2815b9866",
+          "source_split": "train"
+        },
+        "prompt": "Alan likes to support music creators, so instead of downloading songs from the internet, he visits a record store once in a while. He decided now to buy 2 CDs by \"The Dark\", 1 CD by the creator \"AVN\", and 5 CDs that are mixes of songs from the 90s. The price of the \"AVN\" CD is $12 and it is half the price of one CD by \"The Dark\". The 5 CDs of 90s music cost is 40% of all the cost of all other CDs Alan is going to buy. How much will Alan have to pay for all the products?\nSolve step by step. End with #### followed by the numeric answer.",
+        "split": "train",
+        "task": "math"
+      }
+    }
+  ],
+  "sft_length_rejections": [],
+  "stats": {
+    "correction_attempt_limit": 8,
+    "correction_seed_stride": 16,
+    "generated_completions": 2060,
+    "generated_tokens": 558688,
+    "generated_words": 318730,
+    "greedy_generation_seconds": 1697.8167679533362,
+    "harvest_complete": true,
+    "initial_failures": 146,
+    "initial_verification_seconds": 0.008655198849737644,
+    "revision_attempts": 1036,
+    "revision_generation_seconds": 3938.9996251855046,
+    "revision_verification_seconds": 0.016180257312953472,
+    "total_seconds": 5637.825549465604,
+    "training_prompts": 1024,
+    "unresolved_failures": 121,
+    "verified_corrections": 25,
+    "verifier_pass_rate": 0.02413127413127413
+  }
+}

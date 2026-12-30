@@ -1,0 +1,2671 @@
+{
+  "arm": "inherited",
+  "compute_dtype": "float32",
+  "donor_batch_sha256": "da7a6033ff510d742adb1c1120daeca4141e302fac2a1cdce3bb2a8e2be78d97",
+  "draw": 0,
+  "e1_review_sha256": "5271b80856cb57895df493e43ef4c2dc21ca06e0f8f012746a389de9cb5a6fc0",
+  "end_hash": "532763b016e910ea9f50df569fc9e1a17c90b95e06a3db2a54831cf376b4b06f",
+  "learning_rate": 3e-05,
+  "optimizer": "fresh AdamW",
+  "optimizer_seed": 2026120945,
+  "preflight_sha256": "58ef1876034dd125d3cd3f46852582ea2666bbcbf84952dac25a1a3205f2af11",
+  "roles": {
+    "ood_test": [
+      {
+        "d": false,
+        "id": "math500:test:1",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:4",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:7",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:9",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:10",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:11",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:15",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:18",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:19",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:21",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:22",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:24",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:25",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:26",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:33",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:34",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:36",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:41",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:43",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:50",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:60",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:61",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:63",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:64",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:67",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:78",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:80",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:82",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:84",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:88",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:90",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:92",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:94",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:95",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:96",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:99",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:100",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:101",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:103",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:104",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:108",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:109",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:110",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:112",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:114",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:118",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:120",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:123",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:126",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:127",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:129",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:130",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:134",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:136",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:138",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:139",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:143",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:145",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:147",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:149",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:150",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:151",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:152",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:154",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:155",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:156",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:158",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:162",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:163",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:166",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:168",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:170",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:173",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:175",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:176",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:177",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:179",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:183",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:184",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:186",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:188",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:189",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:194",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:197",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:201",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:202",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:203",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:204",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:205",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:213",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:214",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:217",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:219",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:221",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:222",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:224",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:228",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:230",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:231",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:232",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:233",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:236",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:237",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:238",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:239",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:240",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:241",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:244",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:245",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:246",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:247",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:248",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:249",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:251",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:255",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:260",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:264",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:267",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:271",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:272",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:274",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:276",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:279",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:280",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:284",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:285",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:286",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:287",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:288",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:289",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:290",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:292",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:294",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:295",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:296",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:297",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:298",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:302",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:303",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:304",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:306",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:307",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:308",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:309",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:311",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:315",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:317",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:320",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:323",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:324",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:326",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:327",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:328",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:331",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:332",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:334",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:335",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:340",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:344",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:349",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": true,
+        "id": "math500:test:351",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:352",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:354",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:355",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:356",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:357",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:359",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:360",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:361",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:364",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:365",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:371",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:372",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:375",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:376",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:377",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:378",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:379",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:380",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:381",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:382",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:388",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:389",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:390",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:392",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:394",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:400",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:401",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:408",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:409",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:410",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:412",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:415",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:416",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:419",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:421",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:422",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:423",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:425",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:428",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:429",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:431",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:432",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:434",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:435",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:436",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:437",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:444",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:445",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:446",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:448",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:450",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:454",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:456",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:458",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:459",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:460",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:461",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:466",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:467",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:468",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:470",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:473",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:474",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:475",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:478",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:480",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:481",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:482",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:483",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:484",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:485",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:489",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:490",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "math500:test:491",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "math500:test:493",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:494",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:495",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:497",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:498",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "math500:test:499",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      }
+    ],
+    "target_test": [
+      {
+        "d": false,
+        "id": "gsm8k:test:58",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:62",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:86",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:87",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:89",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:102",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:119",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:122",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:147",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:162",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:186",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:187",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:205",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:234",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:255",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:304",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:306",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:353",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:368",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:380",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:406",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:409",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:417",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:422",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:423",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:428",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:439",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:454",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:494",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:505",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:510",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:515",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:539",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:545",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:552",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:570",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:589",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:590",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:607",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:641",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:649",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:652",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:672",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:680",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:699",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:752",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:754",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:763",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:780",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:782",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:796",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:806",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:814",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:823",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:830",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:835",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:840",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:847",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:852",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:857",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:880",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:894",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:901",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:923",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:926",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:951",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:952",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:962",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:984",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:997",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1001",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1012",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1016",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1028",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1030",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1031",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1042",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1046",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1048",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": true,
+        "id": "gsm8k:test:1056",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1070",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": true
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1088",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1147",
+        "inherited": true,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1161",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1166",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1176",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1288",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1309",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      },
+      {
+        "d": false,
+        "id": "gsm8k:test:1314",
+        "inherited": false,
+        "m0": false,
+        "m1": false,
+        "s": false
+      }
+    ]
+  },
+  "seed": 2026110914,
+  "start_hash": "6ced7b6f27030798e6205575c99e8b090710e7f5c90433ce9a54ed77e6b60496",
+  "steps": 25,
+  "training": {
+    "examples": 8,
+    "loss_first": 0.2520814873278141,
+    "loss_last": 0.05295961245428771,
+    "optimizer_steps": 25,
+    "peak_gpu_bytes": 17605942272,
+    "seconds": 164.24957397393882,
+    "seed": 2026120945,
+    "trainable_parameters": 11796480
+  }
+}

@@ -1,6 +1,7 @@
 """Validate function-preserving changes of basis for rank-16 LoRA continuation."""
 
 import argparse
+from dataclasses import replace
 from pathlib import Path
 
 import torch
@@ -149,7 +150,7 @@ def screen(backend, inherited, variants, batches, final, cached, verifier, args,
     from pilot import score
     from third_eye.io import file_digest, write_json
 
-    for name in ("inherited", *VARIANTS):
+    for name in args.arms:
         output = args.output.parent / f"{name}.json"
         if output.exists():
             raise FileExistsError(output)
@@ -189,11 +190,19 @@ def main():
         parser.add_argument("--" + arg, type=Path, required=True)
     parser.add_argument("--archives", nargs=2, type=Path, required=True)
     parser.add_argument("--screen", action="store_true")
+    parser.add_argument("--fp32-preflight", action="store_true")
+    parser.add_argument("--fp32-screen", action="store_true")
+    parser.add_argument("--arms", nargs="+", choices=("inherited", *VARIANTS),
+                        default=("inherited", *VARIANTS))
     args = parser.parse_args()
+    if sum((args.screen, args.fp32_preflight, args.fp32_screen)) > 1:
+        parser.error("Choose a single execution mode")
+    if len(set(args.arms)) != len(args.arms):
+        parser.error("Screen arms must be unique")
     require_gpu_allocation()
     if read(args.e1_review).get("passed") is not True:
         raise ValueError("Function-preserving preflight requires a passing E1 review")
-    if args.output.exists():
+    if args.output.exists() and not args.fp32_screen:
         raise FileExistsError(args.output)
     parent, splits, batches, final, cached, seal, direct, donor, cfg = prepare(args)
     if cfg.training.learning_rate != direct["learning_rate"]:
@@ -205,16 +214,34 @@ def main():
     backend = HFBackend(cfg)
     states = dict(load_states(backend, parent, seal))
     backend.config = cfg
-    result = preflight(backend, states["m1"], splits["train"][:4], cfg.training.rank, args.seed)
+    if args.fp32_preflight or args.fp32_screen:
+        if cfg.model.dtype != "bfloat16" or cfg.model.quantization != "none":
+            raise ValueError("Expected the unquantized archived BF16 model")
+        # Promote the loaded weights so the diagnostic preserves their values.
+        backend.model.to(dtype=torch.float32)
+        backend.config = replace(cfg, model=replace(cfg.model, dtype="float32"))
+        if backend.state_hash() != seal["states"]["d0_native"]["adapter_hash"]:
+            raise ValueError("Precision promotion changed the archived adapter")
     receipt = {
         "seed": args.seed, "draw": 0, "e1_review_sha256": file_digest(args.e1_review),
+        "compute_dtype": backend.config.model.dtype,
         "donor_batch_sha256": donor["batch_sha256"], "optimizer_seed": direct["optimizer_seed"],
         "optimizer": "fresh AdamW", "steps": direct["steps"], "learning_rate": direct["learning_rate"],
     }
-    write_json(args.output, {**receipt, **result})
+    if args.fp32_screen:
+        result = read(args.output)
+        if (any(result[key] != value for key, value in receipt.items())
+                or result["inherited_adapter_hash"] != seal["states"]["m1"]["adapter_hash"]
+                or result["rank"] != cfg.training.rank
+                or set(result["variants"]) != set(VARIANTS)
+                or not all(variant["passed"] for variant in result["variants"].values())):
+            raise ValueError("FP32 screen does not match its compute-node preflight")
+    else:
+        result = preflight(backend, states["m1"], splits["train"][:4], cfg.training.rank, args.seed)
+        write_json(args.output, {**receipt, **result})
     if not result["passed"]:
         raise RuntimeError("Function-preserving preflight failed its starting-prediction check")
-    if args.screen:
+    if args.screen or args.fp32_screen:
         screen(backend, states["m1"], result["variants"], batches, final, cached, verifier, args, receipt)
 
 

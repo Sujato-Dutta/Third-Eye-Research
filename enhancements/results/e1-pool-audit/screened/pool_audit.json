@@ -1,0 +1,47 @@
+{
+  "available_supplementary_items": 6192,
+  "candidate_pool_sha256": "3f5aaef80b971e7a5428cda62e3b5a164b1f7684637f691f56e23eac1e3fe0cc",
+  "excluded_train_rows": {
+    "near_duplicate": 1,
+    "used_or_exact_duplicate": 1280
+  },
+  "excluded_unique_prompts_by_scope": {
+    "bound/target_dev": 256,
+    "bound/train": 1024,
+    "historical_seed42_reservation": 1088,
+    "official_gsm8k_test": 1319,
+    "short/target_dev": 64,
+    "short/train": 1024
+  },
+  "inputs_sha256": {
+    "enhancements\\results\\e1-pool-audit\\bound\\final.json/target_test": "a417127736ae35632c7e82e767030723023a97116d51c915d55f3e13e8e1b40e",
+    "enhancements\\results\\e1-pool-audit\\bound\\selection.json/target_dev": "016d77d45e796f798d4b305b37b94e8452a39786edabb9c8b1e61fcb8086e97f",
+    "enhancements\\results\\e1-pool-audit\\bound\\selection.json/train": "aa8b0291eff92a28c59bb62209519ac8571547d82347fbcf0255169161a0d3f7",
+    "enhancements\\results\\e1-pool-audit\\short\\selection.json/target_dev": "6e67e6aa0c0fe1cf7a57b9118a37b6500bbc9a1c99674dcee7efb3890866effb",
+    "enhancements\\results\\e1-pool-audit\\short\\selection.json/train": "aa8b0291eff92a28c59bb62209519ac8571547d82347fbcf0255169161a0d3f7"
+  },
+  "near_duplicate_shingle_jaccard": 0.85,
+  "nested_designs": {
+    "2500": {
+      "feasible_in_candidate_pool": true,
+      "supplement_items": 1181
+    },
+    "3500": {
+      "feasible_in_candidate_pool": true,
+      "supplement_items": 2181
+    },
+    "4500": {
+      "feasible_in_candidate_pool": true,
+      "supplement_items": 3181
+    }
+  },
+  "official_items": 1319,
+  "order": "Deterministic hash order independent of model outcomes",
+  "source": {
+    "items": 7473,
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d"
+  },
+  "status": "candidate_pool_pending_complete_historical_provenance"
+}

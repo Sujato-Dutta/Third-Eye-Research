@@ -1,0 +1,239 @@
+{
+  "draw": 0,
+  "inputs_sha256": {
+    "2026110900": "268132597386e09cddfd228c82448866f6ca732132b0a16ea59e65c2143ecdfe",
+    "2026110913": "42efb8db138dab7b5005eb5ddc226cf42b19b0d29e26185db70493d87f9dc9be",
+    "2026110914": "a514e0ac6d829b45c413aff487295adc5400a6f61a6888903cbdb1b6462da0ee",
+    "2026110915": "8fa1397f3fdb1cc545924ace6d1d050f7ff8f197f6c9efef33833bbee87a87e9",
+    "2026110916": "c95ce4a3403c1f017f663d804c2187e96afa97d42e8f6d68f7de49b52226e957",
+    "2026110917": "3c7553098bcd79fd25a1476e0a71064d2172139b5c5357ef8734a068d88134f3",
+    "2026110918": "11c1b11bd84610373dc5920103a1cfd08c1fb845b3420238a95cde64bb388c8d",
+    "2026110919": "8cad5959abcbc2f656f288c2a56ab0352d5fcb6c647b3fdaabbcff0aef354a8c"
+  },
+  "intervals": "Percentile bootstrap resampling paired seed rows and problem columns. Recalculate item margins in each draw.",
+  "null": "Exchange transplant verdicts across eligible seed slots within the same problem. Retain the eligible mask, sequential verdicts and each problem's transplant success total. Exact upper-tail probability for total observed overlap.",
+  "reference_inputs_sha256": {
+    "2026110900": "4a5a48884992ff493f04c1adb07d31f351d2c6d51ce7126c98038190236ac157",
+    "2026110913": "25cacf5cb9c8b59e8f0e90b47dcd9b8305c35d3c5212d633b9ff48862a2eda3d",
+    "2026110914": "4fbfb85369a47b60a2bc1ee704dfb90021fe331afd00941c77658c88a3572092",
+    "2026110915": "00f19b7f61efc9129f9cf6bb7de58979d177cb43e890ad3eba32e1280a9a7c25",
+    "2026110916": "7eb96391f03b6832b203a33c0918f7588bc7f02771f3005502714643c3b834da",
+    "2026110917": "4c01f3b843b2cf9eacaf1b52a3c0db4dabfb24a06a16909f32b295159b198de5",
+    "2026110918": "9b105cdfe539c7b3d7615a4fb57c705c81e7dacfc478b001884e8997a526fc8f",
+    "2026110919": "1cfde296e8d57beb095abdfd06e0762fa958f12a4033c2cfe0142b73a194eac6"
+  },
+  "roles": {
+    "ood_test": {
+      "distinct_items": 252,
+      "eligible_direct_error_pairs": 1777,
+      "expected_overlap_pairs": 28.158333333333335,
+      "observed_overlap_pairs": 35,
+      "permutation": {
+        "central_95pct_overlap_pairs": [
+          22,
+          34
+        ],
+        "distinct_transplant_label_assignments": "17021087513835926424618679510005071216640000000000000",
+        "eligible_pairs_on_variable_overlap_items": 204,
+        "items_by_eligible_seed_count": {
+          "1": 6,
+          "2": 7,
+          "3": 8,
+          "4": 11,
+          "5": 9,
+          "6": 12,
+          "7": 20,
+          "8": 179
+        },
+        "items_with_permutable_transplant_labels": 61,
+        "items_with_variable_overlap": 36,
+        "one_sided_exact_p": 0.016368064678402027,
+        "possible_overlap_pairs": [
+          10,
+          54
+        ],
+        "sequential_repairs_on_variable_overlap_items": 70
+      },
+      "rates_and_differences": {
+        "excess_rate_difference": {
+          "estimate_pp": 6.92506360598466,
+          "paired_ci95_pp": [
+            -3.98720925290986,
+            15.970949652867125
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "excess_rate_when_sequential_succeeds": {
+          "estimate_pp": 6.515873015873014,
+          "paired_ci95_pp": [
+            -3.7494039693728407,
+            15.00133085641664
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "expected_rate_difference": {
+          "estimate_pp": 23.17860465557834,
+          "paired_ci95_pp": [
+            14.189042207651969,
+            37.33146316718926
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "expected_rate_when_sequential_fails": {
+          "estimate_pp": 3.6388556618819776,
+          "paired_ci95_pp": [
+            2.271513160205557,
+            5.124140890398713
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "expected_rate_when_sequential_succeeds": {
+          "estimate_pp": 26.817460317460316,
+          "paired_ci95_pp": [
+            17.59719559965105,
+            40.84820008786592
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "observed_rate_difference": {
+          "estimate_pp": 30.103668261562998,
+          "paired_ci95_pp": [
+            16.07093781571665,
+            45.6434167071356
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "transplant_rate_when_sequential_fails": {
+          "estimate_pp": 3.2296650717703352,
+          "paired_ci95_pp": [
+            2.004856685160137,
+            4.698846668726186
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "transplant_rate_when_sequential_succeeds": {
+          "estimate_pp": 33.33333333333333,
+          "paired_ci95_pp": [
+            19.27683209903836,
+            48.750762195121936
+          ],
+          "valid_bootstrap_reps": 10000
+        }
+      },
+      "sequential_failure_pairs": 1672,
+      "sequential_success_pairs": 105,
+      "transplant_repairs_when_sequential_fails": 54
+    },
+    "target_test": {
+      "distinct_items": 107,
+      "eligible_direct_error_pairs": 574,
+      "expected_overlap_pairs": 24.11428571428571,
+      "observed_overlap_pairs": 34,
+      "permutation": {
+        "central_95pct_overlap_pairs": [
+          20,
+          29
+        ],
+        "distinct_transplant_label_assignments": "1598731440843547238989824000000",
+        "eligible_pairs_on_variable_overlap_items": 139,
+        "items_by_eligible_seed_count": {
+          "1": 14,
+          "2": 10,
+          "3": 9,
+          "4": 5,
+          "5": 6,
+          "6": 14,
+          "7": 13,
+          "8": 36
+        },
+        "items_with_permutable_transplant_labels": 36,
+        "items_with_variable_overlap": 25,
+        "one_sided_exact_p": 5.032565769383071e-05,
+        "possible_overlap_pairs": [
+          14,
+          43
+        ],
+        "sequential_repairs_on_variable_overlap_items": 43
+      },
+      "rates_and_differences": {
+        "excess_rate_difference": {
+          "estimate_pp": 14.510676384094111,
+          "paired_ci95_pp": [
+            0.14904695758603395,
+            24.866456039412355
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "excess_rate_when_sequential_succeeds": {
+          "estimate_pp": 12.513562386980116,
+          "paired_ci95_pp": [
+            0.133651532421479,
+            21.540913545296164
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "expected_rate_difference": {
+          "estimate_pp": 21.860631632783527,
+          "paired_ci95_pp": [
+            9.26458812511328,
+            41.78925607757299
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "expected_rate_when_sequential_fails": {
+          "estimate_pp": 8.663780663780663,
+          "paired_ci95_pp": [
+            4.764823675961312,
+            12.613948957023155
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "expected_rate_when_sequential_succeeds": {
+          "estimate_pp": 30.52441229656419,
+          "paired_ci95_pp": [
+            17.089577637275006,
+            50.3379322662023
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "observed_rate_difference": {
+          "estimate_pp": 36.37130801687764,
+          "paired_ci95_pp": [
+            15.929826405796831,
+            56.59564551214377
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "transplant_rate_when_sequential_fails": {
+          "estimate_pp": 6.666666666666667,
+          "paired_ci95_pp": [
+            3.427285201766221,
+            10.621300337395343
+          ],
+          "valid_bootstrap_reps": 10000
+        },
+        "transplant_rate_when_sequential_succeeds": {
+          "estimate_pp": 43.037974683544306,
+          "paired_ci95_pp": [
+            22.727272727272727,
+            63.2183908045977
+          ],
+          "valid_bootstrap_reps": 10000
+        }
+      },
+      "sequential_failure_pairs": 495,
+      "sequential_success_pairs": 79,
+      "transplant_repairs_when_sequential_fails": 33
+    }
+  },
+  "seeds": [
+    2026110913,
+    2026110914,
+    2026110915,
+    2026110916,
+    2026110917,
+    2026110918,
+    2026110919,
+    2026110900
+  ]
+}

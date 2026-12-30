@@ -1,0 +1,326 @@
+{
+  "design_sha256": "c277d0b719ec29d3f0aae52b588b5724304c814a9043557e4b84821e44f9e113",
+  "donor_sha256": [
+    "b3b6a9c830b2d38f86c9fe3bb384fe0455554d2901097d9844d1d2ef8f06dd02",
+    "0758c69d415a11776dd033ae9fc8e7196d57e6724a2cd7afe8f68750c607617c",
+    "8acbdd9f9ba40fee79046c33c6a4b927dc1dce554b109f13f28034d876b9b053"
+  ],
+  "final_manifest_sha256": "b4f9ac82725897e61a1bf84bb0b4bda7885a60ed48e46f86ccb37f6631ac9a8f",
+  "forecaster_fits": 0,
+  "source_tree_sha256": "d5c3bc9fb65a2e416736ff42be7f7ebadf5a44943afc7277c52ef846fed0d1e0",
+  "states": {
+    "d0_direct": {
+      "adapter_hash": "3cf17e2cab470b02e27460a2f352e5eda9618f5e0257f914ebedd256ef5ac413",
+      "arm": "direct",
+      "batch_ids": [
+        "gsm8k:train:5289",
+        "gsm8k:train:901",
+        "gsm8k:train:4706",
+        "gsm8k:train:1909",
+        "gsm8k:train:691",
+        "gsm8k:train:2486",
+        "gsm8k:train:6918",
+        "gsm8k:train:5983"
+      ],
+      "batch_sha256": "921fba9de7be449c16a03219f212256136581e6faec5ee89dfac79517189cbeb",
+      "continuation_available": 1,
+      "draw": 0,
+      "learning_rate": 3e-05,
+      "optimizer_seed": 2026120944,
+      "start_hash": "9950415db0a0fd6dc32b9735f7dbf0474bd243de7f381d0a804fbf8096150b6c",
+      "state_sha256": "ab150a0b142cc3610a82b3f46d04139ef9601c64c4aa84ad452b38241c5649a7",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.3576003797352314,
+        "loss_last": 0.13979693921282887,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9521907200,
+        "seconds": 81.97116009099409,
+        "seed": 2026120944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d0_mitigated": {
+      "adapter_hash": "4bd0f29210f9583e6f4c935f0f156efef5f116143df4e3eb3bec5a6fc166e345",
+      "arm": "mitigated",
+      "batch_ids": [
+        "gsm8k:train:5289",
+        "gsm8k:train:901",
+        "gsm8k:train:4706",
+        "gsm8k:train:1909",
+        "gsm8k:train:691",
+        "gsm8k:train:2486",
+        "gsm8k:train:6918",
+        "gsm8k:train:5983"
+      ],
+      "batch_sha256": "921fba9de7be449c16a03219f212256136581e6faec5ee89dfac79517189cbeb",
+      "continuation_available": 1,
+      "draw": 0,
+      "learning_rate": 1.5e-05,
+      "optimizer_seed": 2026120944,
+      "start_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "state_sha256": "305b440565cbe26dd99e881884191690e55c14fd87c1ccd4d5502aec84a1cb3d",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.20784956961870193,
+        "loss_last": 0.11638633906841278,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9521907200,
+        "seconds": 82.32020960899536,
+        "seed": 2026120944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d0_native": {
+      "adapter_hash": "d03e8186d5c0585d8c1915a9b2b45b72dd408fa69fa39f8e675b9122c425daa0",
+      "arm": "native",
+      "batch_ids": [
+        "gsm8k:train:5289",
+        "gsm8k:train:901",
+        "gsm8k:train:4706",
+        "gsm8k:train:1909",
+        "gsm8k:train:691",
+        "gsm8k:train:2486",
+        "gsm8k:train:6918",
+        "gsm8k:train:5983"
+      ],
+      "batch_sha256": "921fba9de7be449c16a03219f212256136581e6faec5ee89dfac79517189cbeb",
+      "continuation_available": 1,
+      "draw": 0,
+      "learning_rate": 3e-05,
+      "optimizer_seed": 2026120944,
+      "start_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "state_sha256": "8ed132ff716050f2c5371173dfb846bcc9d9f7d85ffc1d3c86437cc628190dca",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.20784956961870193,
+        "loss_last": 0.06455794326029718,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9521907200,
+        "seconds": 82.53014636808075,
+        "seed": 2026120944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d1_direct": {
+      "adapter_hash": "f8219f5b65df2f189364c157743038e8e7189de8dab00a9cc6c79e0bea07fbdb",
+      "arm": "direct",
+      "batch_ids": [
+        "gsm8k:train:4635",
+        "gsm8k:train:1909",
+        "gsm8k:train:5765",
+        "gsm8k:train:7455",
+        "gsm8k:train:6664",
+        "gsm8k:train:901",
+        "gsm8k:train:2137",
+        "gsm8k:train:4792"
+      ],
+      "batch_sha256": "fccffc49b0d0571db08fc1bb90311da565cbf366fdbb746b171a040e92e04cec",
+      "continuation_available": 1,
+      "draw": 1,
+      "learning_rate": 3e-05,
+      "optimizer_seed": 2026220944,
+      "start_hash": "9950415db0a0fd6dc32b9735f7dbf0474bd243de7f381d0a804fbf8096150b6c",
+      "state_sha256": "951a8fa203895e532f530f76a82801ab415b305504534cc17cfadfa7f8ecd16d",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.26989760994911194,
+        "loss_last": 0.09151657484471798,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9548144640,
+        "seconds": 82.62903887906577,
+        "seed": 2026220944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d1_mitigated": {
+      "adapter_hash": "a1bf6506bd85b8be3d13cc5f9019f8bef89975ef804498fd69c8c49a8a8334b3",
+      "arm": "mitigated",
+      "batch_ids": [
+        "gsm8k:train:4635",
+        "gsm8k:train:1909",
+        "gsm8k:train:5765",
+        "gsm8k:train:7455",
+        "gsm8k:train:6664",
+        "gsm8k:train:901",
+        "gsm8k:train:2137",
+        "gsm8k:train:4792"
+      ],
+      "batch_sha256": "fccffc49b0d0571db08fc1bb90311da565cbf366fdbb746b171a040e92e04cec",
+      "continuation_available": 1,
+      "draw": 1,
+      "learning_rate": 1.5e-05,
+      "optimizer_seed": 2026220944,
+      "start_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "state_sha256": "b548b1fe14b5f0cdad06c78785e5219809b66341e16c8563fa253f6655e6f2ee",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.15711739705875516,
+        "loss_last": 0.07069784100167453,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9548144640,
+        "seconds": 82.1245868440019,
+        "seed": 2026220944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d1_native": {
+      "adapter_hash": "89985a245c9c29e5667da2a809332a223aee6ca37618889ce43ba52bf9af4e1f",
+      "arm": "native",
+      "batch_ids": [
+        "gsm8k:train:4635",
+        "gsm8k:train:1909",
+        "gsm8k:train:5765",
+        "gsm8k:train:7455",
+        "gsm8k:train:6664",
+        "gsm8k:train:901",
+        "gsm8k:train:2137",
+        "gsm8k:train:4792"
+      ],
+      "batch_sha256": "fccffc49b0d0571db08fc1bb90311da565cbf366fdbb746b171a040e92e04cec",
+      "continuation_available": 1,
+      "draw": 1,
+      "learning_rate": 3e-05,
+      "optimizer_seed": 2026220944,
+      "start_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "state_sha256": "c2a97923c445c5098ec44d98bd47e2310060e35373f89486cdb70e1b7926afdc",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.15711739705875516,
+        "loss_last": 0.029155158052162733,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9548144640,
+        "seconds": 82.36710407410283,
+        "seed": 2026220944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d2_direct": {
+      "adapter_hash": "349b2dc4cacacdf37139379be9c894d80726ab305c73cb68e22e325926a5e45a",
+      "arm": "direct",
+      "batch_ids": [
+        "gsm8k:train:1909",
+        "gsm8k:train:5983",
+        "gsm8k:train:901",
+        "gsm8k:train:615",
+        "gsm8k:train:786",
+        "gsm8k:train:1110",
+        "gsm8k:train:4635",
+        "gsm8k:train:7455"
+      ],
+      "batch_sha256": "160aa609037f42c793a18f391ec626e7e975cae295dac17f5713ce34e4778b43",
+      "continuation_available": 1,
+      "draw": 2,
+      "learning_rate": 3e-05,
+      "optimizer_seed": 2026320944,
+      "start_hash": "9950415db0a0fd6dc32b9735f7dbf0474bd243de7f381d0a804fbf8096150b6c",
+      "state_sha256": "47307062ac93ec545e3d674ca7e683c778f206797d561b8522cc5e27e245efc8",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.3172301519662142,
+        "loss_last": 0.11861830111593008,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9572364288,
+        "seconds": 79.38237962208223,
+        "seed": 2026320944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d2_mitigated": {
+      "adapter_hash": "b0f31f9123f2eb613a0d53dbd4f42bd59bacc4756a321361179f5fbe544b3508",
+      "arm": "mitigated",
+      "batch_ids": [
+        "gsm8k:train:1909",
+        "gsm8k:train:5983",
+        "gsm8k:train:901",
+        "gsm8k:train:615",
+        "gsm8k:train:786",
+        "gsm8k:train:1110",
+        "gsm8k:train:4635",
+        "gsm8k:train:7455"
+      ],
+      "batch_sha256": "160aa609037f42c793a18f391ec626e7e975cae295dac17f5713ce34e4778b43",
+      "continuation_available": 1,
+      "draw": 2,
+      "learning_rate": 1.5e-05,
+      "optimizer_seed": 2026320944,
+      "start_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "state_sha256": "66a875e48b4b53e80b8a884d802d91e72377aff36fd49e89fdb735dfa467f30c",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.19362731464207172,
+        "loss_last": 0.09747134009376168,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9572364288,
+        "seconds": 82.1583454750944,
+        "seed": 2026320944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "d2_native": {
+      "adapter_hash": "cd37e96b316d2989a66c68597c613eafdb8deea232b96e9f6327aca6410ec55e",
+      "arm": "native",
+      "batch_ids": [
+        "gsm8k:train:1909",
+        "gsm8k:train:5983",
+        "gsm8k:train:901",
+        "gsm8k:train:615",
+        "gsm8k:train:786",
+        "gsm8k:train:1110",
+        "gsm8k:train:4635",
+        "gsm8k:train:7455"
+      ],
+      "batch_sha256": "160aa609037f42c793a18f391ec626e7e975cae295dac17f5713ce34e4778b43",
+      "continuation_available": 1,
+      "draw": 2,
+      "learning_rate": 3e-05,
+      "optimizer_seed": 2026320944,
+      "start_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "state_sha256": "4c45905a76a50f96f4055150a00dca1a1fb991107c9f6a83fe114e1232954ca6",
+      "steps": 25,
+      "training": {
+        "examples": 8,
+        "loss_first": 0.19362731464207172,
+        "loss_last": 0.03967592224944383,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9572364288,
+        "seconds": 82.25635195395444,
+        "seed": 2026320944,
+        "trainable_parameters": 11796480
+      }
+    },
+    "m0": {
+      "adapter_hash": "9950415db0a0fd6dc32b9735f7dbf0474bd243de7f381d0a804fbf8096150b6c",
+      "initial_available": true,
+      "seed": 2026110913,
+      "state_sha256": "60630fa968fceb751ac6873bd161929a1e8bd6173b1187d745fc3bd95697e8fb"
+    },
+    "m1": {
+      "adapter_hash": "ea26ea9eda523c98d2d9ed209e7284af52cfcb56da142770f9e92812b1c052a5",
+      "batch_sha256": "2af36a6a01fdeba67855fa0fbf07e1547b82a827519529eb98de5b64cb9f8ccb",
+      "initial_available": true,
+      "optimizer_seed": 2026111014,
+      "seed": 2026110913,
+      "start_hash": "9950415db0a0fd6dc32b9735f7dbf0474bd243de7f381d0a804fbf8096150b6c",
+      "state_sha256": "93f26cba8b7103c48638e5671996b9dfcfb7012a1093bd937fa1d6ab69af7526",
+      "training": {
+        "examples": 8,
+        "loss_first": 0.3441389910876751,
+        "loss_last": 0.15976588148623705,
+        "optimizer_steps": 25,
+        "peak_gpu_bytes": 9503741952,
+        "seconds": 81.91075978497975,
+        "seed": 2026111014,
+        "trainable_parameters": 11796480
+      }
+    }
+  }
+}

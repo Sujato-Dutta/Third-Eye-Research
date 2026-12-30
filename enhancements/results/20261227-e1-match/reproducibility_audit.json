@@ -1,0 +1,93 @@
+{
+  "archive_metadata_response_sha256": "7cb3ded958a25671459696cdd468fce2277eae29f4a8aa040656c5f3ec4cdeee",
+  "interpretation": "The archived training build differs for the three mismatched inherited endpoints. The matching inherited endpoint still has verifier changes under the different scoring batches. The audit does not isolate the build from other historical execution differences.",
+  "matched_review_sha256": "d1a206b3bbd232ee66066cf8bb7c6b0c9c29dc77d9a69e34b9697ff4bcf4a7fe",
+  "prediction_agreement": {
+    "ood_test": {
+      "f_verdict_matches": 951,
+      "s_exact_text_matches": 252,
+      "s_verdict_matches": 898,
+      "total": 951
+    },
+    "target_test": {
+      "f_verdict_matches": 371,
+      "s_exact_text_matches": 132,
+      "s_verdict_matches": 331,
+      "total": 371
+    }
+  },
+  "seeds": [
+    {
+      "archived_initial_training_loss": 0.20784956961870193,
+      "archived_scoring_pytorch": "2.8.0",
+      "archived_training_pytorch": "2.8.0",
+      "fresh_endpoint_matches": true,
+      "inherited_endpoint_matches": true,
+      "matched_inputs": {
+        "config": true,
+        "donor_batch": true,
+        "optimizer_seed": true,
+        "start_adapter": true,
+        "steps": true
+      },
+      "rerun_initial_training_loss": 0.20784956961870193,
+      "rerun_pytorch": "2.8.0",
+      "rerun_sha256": "8e28a0010044b7968d05e870a9cb541de6e9e524319b463d8f211d68d4439df5",
+      "seed": 2026110913
+    },
+    {
+      "archived_initial_training_loss": 0.25364440493285656,
+      "archived_scoring_pytorch": "2.8.0",
+      "archived_training_pytorch": "2.8.0+cu126",
+      "fresh_endpoint_matches": true,
+      "inherited_endpoint_matches": false,
+      "matched_inputs": {
+        "config": true,
+        "donor_batch": true,
+        "optimizer_seed": true,
+        "start_adapter": true,
+        "steps": true
+      },
+      "rerun_initial_training_loss": 0.25404132157564163,
+      "rerun_pytorch": "2.8.0",
+      "rerun_sha256": "0f883a171b07d515d45dc0e5283867dfd0f65ea4d1c7d31e43be6082738b55f5",
+      "seed": 2026110914
+    },
+    {
+      "archived_initial_training_loss": 0.18364887405186892,
+      "archived_scoring_pytorch": "2.8.0",
+      "archived_training_pytorch": "2.8.0+cu126",
+      "fresh_endpoint_matches": true,
+      "inherited_endpoint_matches": false,
+      "matched_inputs": {
+        "config": true,
+        "donor_batch": true,
+        "optimizer_seed": true,
+        "start_adapter": true,
+        "steps": true
+      },
+      "rerun_initial_training_loss": 0.18429917562752962,
+      "rerun_pytorch": "2.8.0",
+      "rerun_sha256": "9058968aa7ab4ca7817e6ea8565f8823708856ed672f6a5d4ce9a66426ebc87b",
+      "seed": 2026110915
+    },
+    {
+      "archived_initial_training_loss": 0.22104069776833057,
+      "archived_scoring_pytorch": "2.8.0",
+      "archived_training_pytorch": "2.8.0+cu126",
+      "fresh_endpoint_matches": true,
+      "inherited_endpoint_matches": false,
+      "matched_inputs": {
+        "config": true,
+        "donor_batch": true,
+        "optimizer_seed": true,
+        "start_adapter": true,
+        "steps": true
+      },
+      "rerun_initial_training_loss": 0.22182918153703213,
+      "rerun_pytorch": "2.8.0",
+      "rerun_sha256": "716676c12fe37312eed7a9db16bd720cb60a99a1016ed5987477521e13f574e3",
+      "seed": 2026110916
+    }
+  ]
+}

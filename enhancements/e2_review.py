@@ -42,19 +42,22 @@ def review(root, e1_review):
         raise ValueError("Passing E1 review required")
     arms = ("inherited", *VARIANTS)
     outcomes = {"target_test": [], "ood_test": []}
+    dtypes = set()
     for seed in PILOT_SEEDS:
         directory = root / str(seed)
         preflight_path = directory / "preflight.json"
         preflight = read(preflight_path)
         if not preflight["passed"]:
             raise ValueError(f"Failed prediction preflight for {seed}")
+        dtypes.add(preflight["compute_dtype"])
         records = {arm: read(directory / f"{arm}.json") for arm in arms}
         checksum = file_digest(preflight_path)
         for arm, row in records.items():
             if (row["arm"] != arm or row["seed"] != seed or row["draw"] != 0
                     or row["e1_review_sha256"] != e1_hash or row["preflight_sha256"] != checksum
                     or any(row[key] != preflight[key] for key in (
-                        "donor_batch_sha256", "optimizer_seed", "optimizer", "steps", "learning_rate"
+                        "donor_batch_sha256", "optimizer_seed", "optimizer", "steps", "learning_rate",
+                        "compute_dtype",
                     ))
                     or row["training"]["optimizer_steps"] != preflight["steps"]
                     or row["training"]["seed"] != preflight["optimizer_seed"]):
@@ -78,6 +81,8 @@ def review(root, e1_review):
                     [item["s"] for item in inherited]
                 )),
             })
+    if len(dtypes) != 1:
+        raise ValueError("Compute precision differs across seeds")
     roles = {}
     for role, rows in outcomes.items():
         values = np.array([[row["rotation_minus_inherited_pp"][arm] for arm in VARIANTS] for row in rows])
@@ -85,7 +90,7 @@ def review(root, e1_review):
     return {
         "scope": "retrospective four-seed coordinate-change screen, draw zero, shared errors only",
         "passed": all(roles["target_test"]["checks"].values()), "roles": roles,
-        "e1_review_sha256": e1_hash,
+        "e1_review_sha256": e1_hash, "compute_dtype": dtypes.pop(),
     }
 
 

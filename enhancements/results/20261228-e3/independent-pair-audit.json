@@ -1,0 +1,74 @@
+{
+  "pairs": [
+    {
+      "batch_sha256": [
+        "b5ff33e704732711c8f6b1eb528a64763c96fae7bfb2b700a38617ac3d909e18",
+        "2af36a6a01fdeba67855fa0fbf07e1547b82a827519529eb98de5b64cb9f8ccb"
+      ],
+      "optimizer_seeds": [
+        2026111001,
+        2026111014
+      ],
+      "overlap": [
+        "gsm8k:train:901"
+      ],
+      "seeds": [
+        2026110900,
+        2026110913
+      ]
+    },
+    {
+      "batch_sha256": [
+        "c67665317ddb14d40ea9b5b332b233828fdf5a5fa09fdb6f48f33bf49fdb8106",
+        "0dfab299559a289b1a5586f7f16e4c9accf586e788f515fe1f0b0556ce9f5868"
+      ],
+      "optimizer_seeds": [
+        2026111015,
+        2026111016
+      ],
+      "overlap": [
+        "gsm8k:train:4206"
+      ],
+      "seeds": [
+        2026110914,
+        2026110915
+      ]
+    },
+    {
+      "batch_sha256": [
+        "bf2292e347fc242d667ed5a8f8649b66d1b77b109a289dc004320b41a537ee0b",
+        "7cfde1c40b3aa635db3b82b87f61d32d93bb2ac1452af39292758c043c734d4c"
+      ],
+      "optimizer_seeds": [
+        2026111017,
+        2026111018
+      ],
+      "overlap": [
+        "gsm8k:train:1834"
+      ],
+      "seeds": [
+        2026110916,
+        2026110917
+      ]
+    },
+    {
+      "batch_sha256": [
+        "89f40d37a8e6f015654b058879eb4b60b35aaff58ae6289c5553d6f793aaf554",
+        "f27658ef30c9645320083596b0dfccae3ec1136066862b542ce6383cca440642"
+      ],
+      "optimizer_seeds": [
+        2026111019,
+        2026111020
+      ],
+      "overlap": [
+        "gsm8k:train:1164",
+        "gsm8k:train:5418",
+        "gsm8k:train:90"
+      ],
+      "seeds": [
+        2026110918,
+        2026110919
+      ]
+    }
+  ]
+}
