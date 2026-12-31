@@ -29,6 +29,7 @@ runs/
 outputs/
 overleaf_paper
 final_revision_plan.md
+/final_handoff.md
 logs/
 *.safetensors
 *.pt
